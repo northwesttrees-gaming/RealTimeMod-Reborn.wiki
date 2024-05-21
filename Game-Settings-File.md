@@ -12,7 +12,7 @@ This file can be generated in a few locations based on the mod-settings.json fil
 }
 ```
 # 📝 Settings
-### Do Daylight Cycle
+## Do Daylight Cycle
 - When set to false the mod will override the game rule ``doDaylightCycle`` and set the value based on the config value.
 - The mod works best when this setting is set to ``false``. It looks smoother than running it as true.
 
