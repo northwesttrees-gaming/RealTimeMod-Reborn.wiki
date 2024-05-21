@@ -1,3 +1,6 @@
+> [!NOTE]
+> This page is updated to mod version 1.0.0.
+
 # Overview
 This file controls the location where the game config files should be generated.
 You can enable use_world_folder by setting this to true to generate the game config files in each world.
