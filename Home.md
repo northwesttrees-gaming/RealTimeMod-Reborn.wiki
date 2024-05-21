@@ -1,3 +1,3 @@
 # Welcome to the RealTimeMod-Reborn wiki!
 ## Pages
-- ❓ [FAQ]()
+- ❓ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ)
