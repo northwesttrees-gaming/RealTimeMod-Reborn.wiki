@@ -1,3 +1,3 @@
 # Pages
-- ### 📁 [Mod Settings File]()
-- ### 📁 [Game Settings File]()
+- ### 📁 [Mod Settings File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Mod-Settings-File)
+- ### 📁 [Game Settings File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Settings-File)
