@@ -1,0 +1,2 @@
+- ## ❓ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ)
+- ## 📝 [Changelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
