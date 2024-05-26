@@ -13,9 +13,9 @@
 - Added support for the weather to change based on the date changing, new weather will be moved forward to 'day1' in the weather.json file.
 - Added support to check the last played date for debugging purposes. This can be run using the new /rtma get lastDate command.
 ### CHANGES
-- The game_settings.json file now supports do_real_time and do_forecast which enables or disables weather and real-time mechanics.
 - The game_settings.json file now supports do_weather_cycle to change the doWeatherCycle game rule.
 - The game_settings.json file will automatically update for older versions of the file when a world is loaded.
+- The game_settings.json file now supports do_real_time and do_forecast which enables or disables weather and real-time mechanics.
 
 # v1.0.0 - NeoForge 1.20.4
 ### ADDED
