@@ -2,6 +2,7 @@
 > This page is updated to mod version 1.1.0.
 
 # 💬 Overview
+This file was added in NeoForge release 1.1.0.  
 This config file controls the weather in the game and is used in some other features for the mod such as the 7-day forecast.
 
 
