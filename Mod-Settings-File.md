@@ -39,6 +39,7 @@ You can find even more details below about these two settings.
 
 # 🔗 Related Pages
 - [Game Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Settings-File)
+- [Weather File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Weather-File)
 
 # 📑 Changes
 ## v1.0.0
