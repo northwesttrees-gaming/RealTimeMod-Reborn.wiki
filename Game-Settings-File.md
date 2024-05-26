@@ -28,6 +28,7 @@ This file can be generated in a few locations based on the mod-settings.json fil
 
 # 🔗 Related Pages
 - [Mod Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Mod-Settings-File)
+- [Weather File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Weather-File)
 
 # 📑 Changes
 ## v1.0.0
