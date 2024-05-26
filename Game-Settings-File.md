@@ -2,6 +2,8 @@
 > This page is updated to mod version 1.1.0.
 
 # 💬 Overview
+This file was added in release 1.0.0.  
+  
 This config file has some properties for the mod which the player can enable or disable by default.
 This file can be generated in a few locations based on the mod-settings.json file read the page for the file for more information.
 
