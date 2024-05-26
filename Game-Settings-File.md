@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to mod version 1.0.0.
+> This page is updated to mod version 1.1.0.
 
 # 💬 Overview
 This config file has some properties for the mod which the player can enable or disable by default.
@@ -8,13 +8,31 @@ This file can be generated in a few locations based on the mod-settings.json fil
 # 📁 File Example
 ```json
 {
-  "do_daylight_cycle": false
+  "do_daylight_cycle": false,
+  "do_weather_cycle": false,
+  "do_real_time": true,
+  "do_forecast": true
 }
 ```
 # 📝 Settings
 ## Do Daylight Cycle
 - When set to false the mod will override the game rule ``doDaylightCycle`` and set the value based on the config value.
 - The mod works best when this setting is set to ``false``. It looks smoother than running it as true.
+## Do Weather Cycle
+- When set to false the mod will override the game rule ``doWeatherCycle`` and set the value based on the config value.
+- To use forecasts it is required that the value is set to false.
+## Do Real Time
+- When this is set to true the time will update based on the host's computer time.
+## Do Forecast
+- When this is set to true the mod will control the game weather.
 
 # 🔗 Related Pages
 - [Mod Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Mod-Settings-File)
+
+# 📑 Changes
+## v1.0.0
+- Added the setting for 'do_daylight_cycle'
+## v1.1.0
+- Added the setting for 'do_weather_cycle'
+- Added the setting for 'do_real_time'
+- Added the setting for 'do_forecast'
