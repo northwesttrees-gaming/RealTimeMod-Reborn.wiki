@@ -160,3 +160,17 @@ It is possible to run the /rtma set lastDate <day> <month> <year> back in time a
 # 🔗 Related Pages
 - [Mod Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Mod-Settings-File)
 - [Game Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Settings-File)
+
+# 📑 Changes
+## v1.1.0
+- Added the setting for 'weather'
+- Added the setting for 'weather ids'
+- Added the setting for 'weather_name_prefixes'
+- Added the setting for 'weather_name'
+- Added the setting for 'weather_command'
+- Added the setting for 'min_range'
+- Added the setting for 'max_range'
+- Added the setting for 'day1 - day7'
+- Added the setting for 'day'
+- Added the setting for 'month'
+- Added the setting for 'year'
