@@ -1,18 +1,17 @@
 # Upcoming - v1.1.0
 ### ADDED
-
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
 - Added weather forecast generation for the next 7 days.
 - Added global map variables to keep track of the last played date for the date checker script.
 - Added date checker function which is run through the Minecraft function tick tag.
-- Added support to check the last played date for debugging purposes. This can be run using the new /rtma get lastDate command.
 - Added a new command to run the script for the date checker under /rtma run dateChecker.
 - Added more command messages to support the new commands added.
 - Added support to disable time being set to real-time in the game-settings.json file.
-- Added support for the weather to change based on the date changing, new weather will be moved forward to 'day1' in the weather.json file.
 - Added support for weather generation after the weather has been moved towards 'day1'.
 - Added support to the weather.json to have custom weather names and weather name prefixes. Eg Heavy Rain or Moderate Rain etc.
 - Added the date checker script which keeps track of the last time day/month/year the game was played and runs script dependent on dates.
+- Added support for the weather to change based on the date changing, new weather will be moved forward to 'day1' in the weather.json file.
+- Added support to check the last played date for debugging purposes. This can be run using the new /rtma get lastDate command.
 ### CHANGES
 - The game_settings.json file now supports do_real_time and do_forecast which enables or disables weather and real-time mechanics.
 - The game_settings.json file now supports do_weather_cycle to change the doWeatherCycle game rule.
