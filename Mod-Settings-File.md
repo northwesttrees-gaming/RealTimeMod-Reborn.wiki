@@ -1,12 +1,12 @@
 > [!NOTE]
-> This page is updated to mod version 1.0.0.
+> This page is updated to mod version 1.1.0.
 
 # 💬 Overview
 This file controls the location where the game config files should be generated.
 You can enable use_world_folder by setting this to true to generate the game config files in each world.
 If this is set to false then the default location for the server/client config will be used in either the root directory for the server or the root profile directory for the client.
 
-If you are running the mod as a server than make sure to enable is_server to select the proper world folder configuration.
+If you are running the mod as a server then make sure to enable is_server to select the proper world folder configuration.
 You can find even more details below about these two settings.
 
 # 📁 File Example
@@ -37,3 +37,8 @@ You can find even more details below about these two settings.
 
 # 🔗 Related Pages
 - [Game Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Settings-File)
+
+# 📑 Changes
+## v1.0.0
+- Added the setting for 'is_server'
+- Added the setting for 'use_world_folder'
