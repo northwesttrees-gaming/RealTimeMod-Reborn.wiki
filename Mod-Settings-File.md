@@ -2,6 +2,7 @@
 > This page is updated to mod version 1.1.0.
 
 # 💬 Overview
+This file was added in release 1.0.0.  
 This file controls the location where the game config files should be generated.
 You can enable use_world_folder by setting this to true to generate the game config files in each world.
 If this is set to false then the default location for the server/client config will be used in either the root directory for the server or the root profile directory for the client.
