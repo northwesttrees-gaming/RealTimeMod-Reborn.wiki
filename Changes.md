@@ -12,10 +12,17 @@
 - Added the date checker script which keeps track of the last time day/month/year the game was played and runs script dependent on dates.
 - Added support for the weather to change based on the date changing, new weather will be moved forward to 'day1' in the weather.json file.
 - Added support to check the last played date for debugging purposes. This can be run using the new /rtma get lastDate command.
+- Added GUI for seven-day forecast and per day weather page with additional information.
+- Added weather icons for Minecraft clear, rain, and thunder weather.
+- Added moon icons for moon phases which will be coming in a future version.
+- Added a new command for '/rtm weather' which opens the seven-day forecast GUI.
+- Added weather.json value called icon in both the weather object and day# objects to allow support for GUI icon detection.
 ### CHANGES
 - The game_settings.json file now supports do_weather_cycle to change the doWeatherCycle game rule.
 - The game_settings.json file will automatically update for older versions of the file when a world is loaded.
 - The game_settings.json file now supports do_real_time and do_forecast which enables or disables weather and real-time mechanics.
+### NOTES
+- Custom weather icons can be requested but will require me to manually make and add them to the UI.
 
 # v1.0.0 - NeoForge 1.20.4
 ### ADDED
