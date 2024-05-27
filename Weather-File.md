@@ -17,6 +17,7 @@ This config file controls the weather in the game and is used in some other feat
       },
       "weather_name": "Sunny",
       "weather_command": "weather clear 1d",
+      "icon": "minecraft:clear",
       "min_range": 1,
       "max_range": 63
     },
@@ -28,6 +29,7 @@ This config file controls the weather in the game and is used in some other feat
       },
       "weather_name": "Rain",
       "weather_command": "weather rain 1d",
+      "icon": "minecraft:rain",
       "min_range": 64,
       "max_range": 84
     },
@@ -38,6 +40,7 @@ This config file controls the weather in the game and is used in some other feat
       },
       "weather_name": "Storm",
       "weather_command": "weather thunder 1d",
+      "icon": "minecraft:thunder",
       "min_range": 85,
       "max_range": 100
     }
@@ -45,6 +48,7 @@ This config file controls the weather in the game and is used in some other feat
   "day1": {
     "weather_name": "Sunny",
     "weather_command": "weather clear 1d",
+    "icon": "minecraft:clear",
     "day": 27.0,
     "month": 4.0,
     "year": 2024.0
@@ -52,6 +56,7 @@ This config file controls the weather in the game and is used in some other feat
   "day2": {
     "weather_name": "Sunny",
     "weather_command": "weather clear 1d",
+    "icon": "minecraft:clear",
     "day": 27.0,
     "month": 4.0,
     "year": 2024.0
@@ -59,6 +64,7 @@ This config file controls the weather in the game and is used in some other feat
   "day3": {
     "weather_name": "Light Rain",
     "weather_command": "weather rain 1d",
+    "icon": "minecraft:rain",
     "day": 28.0,
     "month": 4.0,
     "year": 2024.0
@@ -66,6 +72,7 @@ This config file controls the weather in the game and is used in some other feat
   "day4": {
     "weather_name": "Sunny",
     "weather_command": "weather clear 1d",
+    "icon": "minecraft:clear",
     "day": 29.0,
     "month": 4.0,
     "year": 2024.0
@@ -73,6 +80,7 @@ This config file controls the weather in the game and is used in some other feat
   "day5": {
     "weather_name": "Sunny",
     "weather_command": "weather clear 1d",
+    "icon": "minecraft:clear",
     "day": 30.0,
     "month": 4.0,
     "year": 2024.0
@@ -80,6 +88,7 @@ This config file controls the weather in the game and is used in some other feat
   "day6": {
     "weather_name": "Thunder Storm",
     "weather_command": "weather thunder 1d",
+    "icon": "minecraft:thunder",
     "day": 31.0,
     "month": 4.0,
     "year": 2024.0
@@ -87,6 +96,7 @@ This config file controls the weather in the game and is used in some other feat
   "day7": {
     "weather_name": "Heavy Rain",
     "weather_command": "weather rain 1d",
+    "icon": "minecraft:rain",
     "day": 1.0,
     "month": 5.0,
     "year": 2024.0
@@ -124,6 +134,9 @@ This config file controls the weather in the game and is used in some other feat
 - The weather command is the command that should run to change the weather.
 - Other mods that have commands to set the weather can be used in this command line.
 - You don't need the slash '/' for the command, and it is advised to leave it out.
+### Icon
+- This is the id I have assigned the icons I have made and added support for.
+- The icons can be found on [this page](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Weather-File-Icons) with their icon strings.
 ### Min/Max Range
 - Controls the probability of the weather generating.
 - The minimum range is a value of 1.
@@ -166,12 +179,14 @@ It is possible to run the /rtma set lastDate <day> <month> <year> back in time a
 # 📑 Changes
 ## v1.1.0
 - Added the setting for 'weather'
-- Added the setting for 'weather ids'
+- Added the setting for weather 'ids'
+- Added the setting for weather 'icon'
 - Added the setting for 'weather_name_prefixes'
 - Added the setting for 'weather_name'
 - Added the setting for 'weather_command'
 - Added the setting for 'min_range'
 - Added the setting for 'max_range'
+- Added the setting for day# 'icon'
 - Added the setting for 'day1 - day7'
 - Added the setting for 'day'
 - Added the setting for 'month'
