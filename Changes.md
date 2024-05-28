@@ -4,16 +4,20 @@
 - Added support for moon phases was added to the weather forecast page GUI.
 - Added support for Serene Seasons check the wiki page for Serene Seasons for more information.
 - Added six advancements related to the mod.
+- Added support for the /rtm time command to get a 24h format and 12h format.
 ### CHANGES
 - The game_settings.json file now supports hemisphere to change the direction the moon phases render in.
 - Real Time now is influenced by moon time which sets the time based on the first week in the game, so you can see the details below.
 - Changed the icons for the moons for the weather forecast pages.
+- The get parameter in the rtm time command has been changed to a string to support both 12 and 24 formats.
 ### FIXES
 - Fixed display time for the date on the weather page.
 - Fixed moon phase not changing from full moon.
 ### NOTES
 - The hemisphere affects the direction in which the moon phase goes.
 - Moon time is influenced by the day of the month and how many days are in the set month.
+- The rtm time get command is now rtm time format.
+- The rtm time format can be 12 or 24.
 
 # RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
