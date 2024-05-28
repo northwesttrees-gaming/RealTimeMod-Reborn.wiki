@@ -41,7 +41,7 @@
 ### NOTES
 - Custom weather icons can be requested but will require me to manually make and add them to the UI.
 
-# v1.0.0 - NeoForge 1.20.4
+# RTM 1.0.0 | NeoForge 1.20.4
 ### ADDED
 - Added the RTM TIME GET public command to get the time of day.
 - Added the RTMA RUN TIME script command which requires op permission level 2.
