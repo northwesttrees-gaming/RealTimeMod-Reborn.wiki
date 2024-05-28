@@ -15,7 +15,7 @@
 - The hemisphere affects the direction in which the moon phase goes.
 - Moon time is influenced by the day of the month and how many days are in the set month.
 
-# 1.1.0 - NeoForge 1.20.4
+# RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
 - Added weather forecast generation for the next 7 days.
