@@ -1,4 +1,7 @@
-# Upcoming - v1.1.0
+# Upcoming - v1.2.0
+Coming Soon!
+
+# v1.1.0 - NeoForge 1.20.4
 ### ADDED
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
 - Added weather forecast generation for the next 7 days.
