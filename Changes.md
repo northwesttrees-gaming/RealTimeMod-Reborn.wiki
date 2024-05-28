@@ -1,5 +1,12 @@
 # Upcoming - v1.2.0
-Coming Soon!
+### ADDED
+- Added support for the northern and southern hemispheres
+### CHANGES
+- The game_settings.json file now supports hemisphere to change the direction the moon phases render in.
+- Real Time now is influenced by moon time which sets the time based on the first week in the game see below for details.
+### NOTES
+- The hemisphere affects the direction the moon phase goes.
+- Moon time is influenced by the day of the month and how many days are in the set month.
 
 # v1.1.0 - NeoForge 1.20.4
 ### ADDED
