@@ -68,12 +68,11 @@
 - There will be a new setting in the game_settings.json file that can toggle which version.
 - But this will only affect the forecast page, not the actual game's moon texture.
 ### ❓ What is the average day length for each moon phase?
-- As stated above it will be based on how many days so the amount of days varies.
-- The math used is (days / 8 = moon duration)
-- 31 days equals out to 3.875.
-- 30 days equals out to 3.75.
-- 29 days equals out to 3.625.
-- 28 days equals out to 3.5.
+- The phases are pre-calculated based on how many days the month has.
+- For months with 31 days, 7 phases are 4 days, and the last phase is 3 days.
+- For months with 30 days, 6 phases are 4 days, and the last 2 phases are 3 days.
+- For February with 29 days (Leap year), 5 phases are 4 days, and the last 3 phases are 3 days
+- For February with 28 days, 4 phases are 4 days, and the last 4 phases are 3 days.
 
 # Feature FAQ
 ### ❓ Will this version get the calendar like the forge version?
