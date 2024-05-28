@@ -13,6 +13,7 @@ If the suggestion is within the capacity of MCreator, NeoForge and Minecraft, it
 - [ ] Realistic moon phases.
 - [ ] 24-hour time command format support.
 - [ ] Calendar GUI, and calendar page support.
+- [ ] Serene Seasons Support.
 - [ ] Dimension news feature.
 - [ ] Dimension-based events.
 - [ ] Community suggestions and requests.
