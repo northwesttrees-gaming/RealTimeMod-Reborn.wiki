@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to mod version 1.1.0.
+> This page is updated to mod version 1.2.0.
 
 # 💬 Overview
 This file was added in release 1.0.0.  
