@@ -52,13 +52,31 @@
 - Due to how Minecraft is set up and what MCreator offers there is no way I can do this without adding official support.
 - However, if the mod has lots of downloads I can work towards adding support officially, in this case, open a feature request on the issue tab.
 
-# Feature FAQ
-### ❓ Will this version get the calendar like the forge version?
-- Yep, this is on my to-do list I will be remaking the calendar and adding better customization support.
-### ❓ Will you make a 24-hour format?
-- Maybe one day, though right now no.
+# Moon Phase FAQ
 ### ❓ The moon phase does not change why?
 - This is because of the way the time is currently calculated.
 - For proper support for moon phases I need to calculate IRL moon cycles and then apply this to each month in-game.
 - However, this will be added soon though 1.0.0 and 1.1.0 don't have support for it.
 - ``1.2.0`` will hopefully bring moon cycles to the mod.
+### ❓ The full moon IRL and mod full moon don't match why?
+- The moon phases IRL are not on exact days. Many conditions can alter the actual real phase of our moon.
+- The mod instead calculates the moon stage based on the number of days that month and decides it by the 8 phases.
+- This gives a bit more accuracy.
+- If it was done based on real time it would require recalibration ever so often which if not done would make the feature break.
+### ❓ Will there be support for the northern and southern hemispheres?
+- Yes, I can add support for this and plan to do so. 
+- There will be a new setting in the game_settings.json file that can toggle which version.
+- But this will only affect the forecast page, not the actual game's moon texture.
+### ❓ What is the average day length for each moon phase?
+- As stated above it will be based on how many days so the amount of days varies.
+- The math used is (days / 8 = moon duration)
+- 31 days equals out to 3.875.
+- 30 days equals out to 3.75.
+- 29 days equals out to 3.625.
+- 28 days equals out to 3.5.
+
+# Feature FAQ
+### ❓ Will this version get the calendar like the forge version?
+- Yep, this is on my to-do list I will be remaking the calendar and adding better customization support.
+### ❓ Will you make a 24-hour format?
+- Maybe one day, though right now no.
