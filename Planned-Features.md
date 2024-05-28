@@ -5,15 +5,21 @@ If the suggestion is within the capacity of MCreator, NeoForge and Minecraft, it
 
 ## The List
 ### Done
+- [x] Custom weather support
 - [x] IRL time to game time
+- [x] Weather forecast GUIs
 - [x] Weather system
-- [x] Custom weather support.
-- [x] Weather forecast GUIs.
+### Upcoming
+- [x] Advancements
+- [x] Moon phase support
+- [x] Serene seasons support
+- [x] Support for southern and northern hemispheres
 ### ToDo
-- [ ] Realistic moon phases.
-- [ ] 24-hour time command format support.
-- [ ] Calendar GUI, and calendar page support.
-- [ ] Serene Seasons Support.
-- [ ] Dimension news feature.
-- [ ] Dimension-based events.
-- [ ] Community suggestions and requests.
+- [ ] 24-hour time command format support
+- [ ] Calendar GUI
+- [ ] Calendar page support
+- [ ] Customizable calendar events
+- [ ] Environment events for each dimension
+- [ ] Dimension news and news alerts
+- [ ] Real-time offset setting
+- [ ] Community suggestions and requests
