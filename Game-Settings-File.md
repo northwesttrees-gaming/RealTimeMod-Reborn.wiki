@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to mod version 1.1.0.
+> This page is updated to mod version 1.2.0.
 
 # 💬 Overview
 This file was added in release 1.0.0.  
@@ -10,6 +10,7 @@ This file can be generated in a few locations based on the mod-settings.json fil
 # 📁 File Example
 ```json
 {
+  "hemisphere": "northern",
   "do_daylight_cycle": false,
   "do_weather_cycle": false,
   "do_real_time": true,
@@ -17,15 +18,23 @@ This file can be generated in a few locations based on the mod-settings.json fil
 }
 ```
 # 📝 Settings
+## Hemisphere
+- This setting was added in RTM 1.2.0 for NeoForge.
+- This setting controls seasons and moon phases which will be tuned to the IRL hemisphere conditions.
+- This setting supports ``northern`` and ``southern`` values.
 ## Do Daylight Cycle
+- This setting was added in RTM 1.0.0 for NeoForge.
 - When set to false the mod will override the game rule ``doDaylightCycle`` and set the value based on the config value.
 - The mod works best when this setting is set to ``false``. It looks smoother than running it as true.
 ## Do Weather Cycle
+- This setting was added in RTM 1.1.0 for NeoForge.
 - When set to false the mod will override the game rule ``doWeatherCycle`` and set the value based on the config value.
 - To use forecasts it is required that the value is set to false.
 ## Do Real Time
+- This setting was added in RTM 1.1.0 for NeoForge.
 - When this is set to true the time will update based on the host's computer time.
 ## Do Forecast
+- This setting was added in RTM 1.1.0 for NeoForge.
 - When this is set to true the mod will control the game weather.
 
 # 🔗 Related Pages
@@ -39,3 +48,6 @@ This file can be generated in a few locations based on the mod-settings.json fil
 - Added the setting for 'do_weather_cycle'
 - Added the setting for 'do_real_time'
 - Added the setting for 'do_forecast'
+## v1.2.0
+- Added the setting for 'hemisphere'
+- Added values for ``hemisphere`` called ``northern`` and ``southern``
