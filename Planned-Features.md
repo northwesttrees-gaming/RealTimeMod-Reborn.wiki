@@ -10,12 +10,12 @@ If the suggestion is within the capacity of MCreator, NeoForge and Minecraft, it
 - [x] Weather forecast GUIs
 - [x] Weather system
 ### Upcoming
+- [x] 24-hour time command format support
 - [x] Advancements
 - [x] Moon phase support
 - [x] Serene seasons support
 - [x] Support for southern and northern hemispheres
 ### ToDo
-- [ ] 24-hour time command format support
 - [ ] Calendar GUI
 - [ ] Calendar page support
 - [ ] Customizable calendar events
