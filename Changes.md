@@ -3,10 +3,14 @@
 - Added support for the northern and southern hemispheres
 - Added support for moon phases was added to the weather forecast page GUI.
 - Added support for Serene Seasons check the wiki page for Serene Seasons for more information.
+- Added six advancements related to the mod.
 ### CHANGES
 - The game_settings.json file now supports hemisphere to change the direction the moon phases render in.
 - Real Time now is influenced by moon time which sets the time based on the first week in the game, so you can see the details below.
 - Changed the icons for the moons for the weather forecast pages.
+### FIXES
+- Fixed display time for the date on the weather page.
+- Fixed moon phase not changing from full moon.
 ### NOTES
 - The hemisphere affects the direction in which the moon phase goes.
 - Moon time is influenced by the day of the month and how many days are in the set month.
