@@ -1,6 +1,9 @@
-- ## 💡 [Planned Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Planned-Features)
-- ## ❓ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ)
-- ## 📝 [Changelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
-- ## 📕 [Config Files](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Config-Files)
-- ## ⭐ [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands)
-- ## 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
+## 🧪 Development
+- 📝 [Changelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
+- 💡 [Planned Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Planned-Features)
+
+## 📑 Pages
+- ⭐ [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands)
+- 📕 [Config Files](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Config-Files)
+- ❓ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ)
+- 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
