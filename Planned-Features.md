@@ -18,7 +18,7 @@ If the suggestion is within the capacity of MCreator, NeoForge and Minecraft, it
 ### ToDo
 - [ ] Calendar GUI
 - [ ] Calendar page support
-- [ ] Custom time duration settings
+- [ ] Custom time speed settings
 - [ ] Customizable calendar events
 - [ ] Environment events for each dimension
 - [ ] Dimension news and news alerts
