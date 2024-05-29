@@ -57,7 +57,7 @@
 - This is because of the way the time is currently calculated.
 - For proper support for moon phases I need to calculate IRL moon cycles and then apply this to each month in-game.
 - However, this will be added soon though 1.0.0 and 1.1.0 don't have support for it.
-- ``1.2.0`` will hopefully bring moon cycles to the mod.
+- ``1.2.0`` will bring moon cycles to the mod.
 ### ❓ The full moon IRL and mod full moon don't match why?
 - The moon phases IRL are not on exact days. Many conditions can alter the actual real phase of our moon.
 - The mod instead calculates the moon stage based on the number of days that month and decides it by the 8 phases.
@@ -78,4 +78,6 @@
 ### ❓ Will this version get the calendar like the forge version?
 - Yep, this is on my to-do list I will be remaking the calendar and adding better customization support.
 ### ❓ Will you make a 24-hour format?
-- Maybe one day, though right now no.
+- ``1.2.0`` will bring this feature.
+### ❓ Will you add support for Serene Seasons?
+- Yes, This was already added to the mod in the upcoming release for 1.2.0.
