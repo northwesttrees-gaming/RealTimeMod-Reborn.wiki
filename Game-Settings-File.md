@@ -14,7 +14,9 @@ This file can be generated in a few locations based on the mod-settings.json fil
   "do_daylight_cycle": false,
   "do_weather_cycle": false,
   "do_real_time": true,
-  "do_forecast": true
+  "do_forecast": true,
+  "real_time_minute_offset": 0,
+  "real_time_hour_offset": 0
 }
 ```
 # 📝 Settings
@@ -36,6 +38,14 @@ This file can be generated in a few locations based on the mod-settings.json fil
 ## Do Forecast
 - This setting was added in RTM 1.1.0 for NeoForge.
 - When this is set to true the mod will control the game weather.
+## Real Time Minute Offset
+- This setting was added in RTM 1.2.0 for NeoForge.
+- It can offset the time in minutes.
+- Its range is between -60 and 60.
+## Real Time Hour Offset
+- This setting was added in RTM 1.2.0 for NeoForge.
+- It can offset the time in minutes.
+- Its range is between -24 and 24.
 
 # 🔗 Related Pages
 - [Mod Setting File](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Mod-Settings-File)
@@ -49,5 +59,6 @@ This file can be generated in a few locations based on the mod-settings.json fil
 - Added the setting for 'do_real_time'
 - Added the setting for 'do_forecast'
 ## v1.2.0
-- Added the setting for 'hemisphere'
+- Added the settings for 'hemisphere', 'real_time_minute_offset', and 'real_time_hour_offset'.
 - Added values for ``hemisphere`` called ``northern`` and ``southern``
+- Forecast does not adjust if the offset is applied due to it not storing forecasts outside of what is being displayed.
