@@ -27,3 +27,6 @@ If the suggestion is within the capacity of MCreator, NeoForge and Minecraft, it
 - [ ] Dimension news and news alerts
 - [ ] Community suggestions and requests
 - [ ] Real-time offset moon phase and forecast support
+
+# Notes
+- Real-Time Offset has partial support at the moment. It will require an overhaul of the mod to add full support.
