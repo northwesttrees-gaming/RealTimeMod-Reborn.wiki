@@ -22,6 +22,7 @@
 - The rtm time format can be 12 or 24.
 - The real_time_hour_offset ranges between -24 and 24.
 - The real_time_minute_offset ranges between -60 and 60.
+- The moon phase does not change when offsetting the real-time, this is because of the weather forecast.
 
 # RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
