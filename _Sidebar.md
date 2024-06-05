@@ -1,5 +1,6 @@
 # 🧪 Development
 - ### 📝 [Changelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
+- ### 🐞 [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues)
 - ### 💡 [Planned Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Planned-Features)
 
 # 📑 Pages
