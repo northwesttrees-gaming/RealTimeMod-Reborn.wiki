@@ -2,86 +2,77 @@
 > This page is a Work In Progress for the release of Real Time Mod 2.0.0.
 
 ## realtimeEnabled
-> [!NOTE]
-> - When true, the mod will set the **"doDaylightCycle"** to false.
-> - When false, the mod will set the **"doDaylightCycle"** to true.
+- When true, the mod will set the **"doDaylightCycle"** to false.
+- When false, the mod will set the **"doDaylightCycle"** to true.
 
 | Values | Description |
 | --- | --- |
 | true / false | When enabled, the mod becomes active. |
 
 ## realtimeOffsetMinutes
-> [!NOTE]
-> - A value of 60 is one hour.
-> - Mainly use to offset the game time to match local time when running off of a server.
+- A value of 60 is one hour.
+- Mainly use to offset the game time to match local time when running off of a server.
 
 | Values | Description |
 | --- | --- |
 | Number in minutes | Allows the time to be shifted. Note: On servers, time is based on the host computer’s system clock. |
 
 ## realtimeTotalMoonDays
-> [!NOTE]
-> - The moon phase will last for the amount of days set before changing.
-> - For example: 4 days will make the moon phase stay the same for 4 days before changing.
-> - Set to 4 days to have the moon days act more like real days.
-> - Set to 1 day to have the moon days act more like vanilla Minecraft.
+- The moon phase will last for the amount of days set before changing.
+- For example: 4 days will make the moon phase stay the same for 4 days before changing.
+- Set to 4 days to have the moon days act more like real days.
+- Set to 1 day to have the moon days act more like vanilla Minecraft.
 
 | Values | Description |
 | --- | --- |
 | 1 or higher | Sets the number of days for each moon phase. A value of 4 closely matches real life. |
 
 ## realtimeWeatherEnabled
-> [!NOTE]
-> - When true, the mod will set the **"doWeatherCycle"** to false.
-> - When false, the mod will set the **"doWeatherCycle"** to true.
-> - When true Real Time Mod will take over the weather system.
-> - This enables some features like forecasts.
+- When true, the mod will set the **"doWeatherCycle"** to false.
+- When false, the mod will set the **"doWeatherCycle"** to true.
+- When true Real Time Mod will take over the weather system.
+- This enables some features like forecasts.
 
 | Values | Description |
 | --- | --- |
 | true / false | When enabled, the mod controls all weather patterns. |
 
 ## realtimeSeasonalWeatherEnabled
-> [!NOTE]
-> - When true the mod will customize the rain, thunder and clear probability based on the IRL month.
+- When true the mod will customize the rain, thunder and clear probability based on the IRL month.
 
 | Values | Description |
 | --- | --- |
 | true / false | When enabled, weather patterns change dynamically based on the current month. |
 
 ## realtimeRainChance
-> [!NOTE]
-> - Only used if realtimeWeatherEnabled is enabled and realtimeSeasonalWeatherEnabled is disabled.
-> - Sets a static probability for your rain/thunder chance.
-> - This value ranges between 0 and 100 and reflects a % chance.
+- Only used if realtimeWeatherEnabled is enabled and realtimeSeasonalWeatherEnabled is disabled.
+- Sets a static probability for your rain/thunder chance.
+- This value ranges between 0 and 100 and reflects a % chance.
 
 | Values | Description |
 | --- | --- |
 | 0 to 100 | Sets the percentage chance (0–100) for rain to occur. |
 
 ## realtimeThunderChanceWhenRaining
-> [!NOTE]
-> - Only used if realtimeWeatherEnabled is enabled and realtimeSeasonalWeatherEnabled is disabled.
-> - Sets a static probability for your thunder chance if the day will rain.
-> - This value ranges between 0 and 100 and reflects a % chance.
-> - The % chance is based on the rain percent.
-> - For example if you have 50% rain, and 50% thunder, you will have 50% clear, 25% rain, and 25% thunder chances.
+- Only used if realtimeWeatherEnabled is enabled and realtimeSeasonalWeatherEnabled is disabled.
+- Sets a static probability for your thunder chance if the day will rain.
+- This value ranges between 0 and 100 and reflects a % chance.
+- The % chance is based on the rain percent.
+- For example if you have 50% rain, and 50% thunder, you will have 50% clear, 25% rain, and 25% thunder chances.
 
 | Values | Description |
 | --- | --- |
 | 0 to 100 | Sets the percentage chance (0–100) for a thunderstorm to occur during rain. |
 
 ## realtimeUseSouthHemisphere
-> [!NOTE]
-> - When set to true some aspects like seasons, moon phases and other features reflect the southern hemisphere.
+- When set to true some aspects like seasons, moon phases and other features reflect the southern hemisphere.
 
 | Values | Description |
 | --- | --- |
 | true / false | When enabled, mechanics are adjusted for the southern hemisphere. |
 
 ## realtimeTimeDifficultyMultiplier
-> [!NOTE]
-> - Will multiply the game time by 8 increasing the games [regional difficulty](https://minecraft.wiki/w/Difficulty#Regional_difficulty).
+- Will multiply the game time by 8 increasing the games [regional difficulty](https://minecraft.wiki/w/Difficulty#Regional_difficulty).
 
 | Values | Description |
 | --- | --- |
