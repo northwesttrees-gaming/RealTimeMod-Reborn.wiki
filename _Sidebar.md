@@ -8,3 +8,6 @@
 - ### 📕 [Config Files](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Config-Files)
 - ### ❓ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ)
 - ### 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
+
+# Upcoming 2.0.0
+# ⚙️ [Game Rules]()
