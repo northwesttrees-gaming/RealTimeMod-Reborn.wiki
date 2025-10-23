@@ -4,7 +4,6 @@
 - ### 💡 [Planned Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Planned-Features)
 
 # 📑 Pages
-- ### 📕 [Config Files](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Config-Files)
 - ### 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
 
 # Upcoming 2.0.0
