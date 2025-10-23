@@ -1,6 +1,7 @@
 # RTM 2.0.0 | NeoForge 1.21.1
 > [!NOTE]
 > This mod has been remade from the ground up.
+> This version is still being developed!
 ### ADDED
 - Added several game rule settings that control features about the mod.
 - Added a command to handle some mechanics.
