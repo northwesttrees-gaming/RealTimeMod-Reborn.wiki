@@ -1,3 +1,16 @@
+# RTM 2.0.0 | NeoForge 1.21.1
+> [!NOTE]
+> This mod has been remade from the ground up.
+### ADDED
+- Added several game rule settings that control features about the mod.
+- Added a command to handle some mechanics.
+- Added thermostat block to test local temperature.
+- Added key bind to open a forecast overlay.
+- Added new time mechanics.
+- Added new weather mechanics.
+- Added new moon phase mechanics.
+- Added passive support for [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons).
+
 # RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
