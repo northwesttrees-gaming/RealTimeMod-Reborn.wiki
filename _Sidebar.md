@@ -4,7 +4,7 @@
 - ### 💡 [Planned Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Planned-Features)
 
 # 📑 Wiki Pages
-If your looking for version 1 pages you can find them here:
+Select what version of the mod your using 1.0 or 2.0!
 - ### 📕 [Wiki 1.0.0 Pages]()
 - ### 📗 [Wiki 2.0.0 Pages]()
 
