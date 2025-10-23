@@ -3,4 +3,4 @@ RealTimeMod Reborn is a Minecraft mod that converts the time of the computer hos
 
 ## Wiki for Older Versions
 If your looking for version 1 pages you can find them here:
-- [Version 1 Pages]()
+- [Wiki 1.0.0 Pages](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-1.0.0-Pages)
