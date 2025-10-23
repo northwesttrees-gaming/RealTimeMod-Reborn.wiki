@@ -10,6 +10,9 @@
 - Added new weather mechanics.
 - Added new moon phase mechanics.
 - Added passive support for [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons).
+- Added support for southern and northern hemisphere.
+- Added support time offset for server time support.
+- ❗ Much more is being worked on, check back later for more changes!
 
 # RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
