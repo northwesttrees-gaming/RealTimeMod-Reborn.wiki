@@ -10,4 +10,4 @@
 - ### 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
 
 # Upcoming 2.0.0
-# ⚙️ [Game Rules]()
+- ### ⚙️ [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules)
