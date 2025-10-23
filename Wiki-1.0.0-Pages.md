@@ -2,4 +2,4 @@
 - ### 💬 [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands-1.0.0)
 
 ## Other
-- ### ⁉️ [FAQ]()
+- ### ⁉️ [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ-1.0.0)
