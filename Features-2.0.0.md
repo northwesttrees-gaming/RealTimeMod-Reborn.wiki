@@ -57,6 +57,6 @@
 - Forecast shows the moon phase for the day as well.
 - Above the window has the local temperature for the player, date and time of day.
 
-## ⚙️ Modding Support.
+## ⚙️ Modding Support
 - Many features should work with other mods.
 - We also have tag support when even possible allowing mods to add custom support if needed.
