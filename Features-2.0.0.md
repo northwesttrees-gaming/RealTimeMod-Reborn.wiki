@@ -1,3 +1,6 @@
+> [!NOTE]
+> This list is still being worked on, more features are planned!
+
 ## ☀️ Realtime Support
 - A game rule enables/disables this feature.
 - Support for making the time update based on computer time.
