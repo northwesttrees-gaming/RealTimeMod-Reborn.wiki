@@ -2,17 +2,25 @@
 > [!NOTE]
 > - This mod has been remade from the ground up.
 > - This version is still being developed!
-### ADDED
-- Added several game rule settings that control features about the mod.
-- Added a command to handle some mechanics.
-- Added thermostat block to test local temperature.
-- Added key bind to open a forecast overlay.
+### MECHANICS
 - Added new time mechanics.
 - Added new weather mechanics.
+- Added new temperature mechanics.
 - Added new moon phase mechanics.
-- Added passive support for [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons).
-- Added support for southern and northern hemisphere.
+- Added new hemisphere support.
 - Added support time offset for server time support.
+### BLOCKS
+- Added thermostat block to test local temperature.
+### KEY BINDS
+- Added key bind to open a forecast overlay.
+### COMMANDS
+- Added realtimemod command to help with modding and core mechanics>
+- Added format command to allow players customize their experience.
+### GAME RULES
+- Added several game rule settings that control features about the mod.
+### THIRD PARTY SUPPORT
+- Added passive support for [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons).
+### MORE TO COME
 - ❗ Much more is being worked on, check back later for more changes!
 
 # RTM 1.1.0 | NeoForge 1.20.4
