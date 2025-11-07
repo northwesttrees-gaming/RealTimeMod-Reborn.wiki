@@ -19,7 +19,7 @@ Mod wiki pages for each kind of mod element can be found below.
 | 💬 | Commands |
 | ⚔️ | Damage |
 | 📕 | Enchantments |
-| ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0) |
+| ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules) |
 | ⌨️ | Key Binds |
 | 🖥️ | Overlays |
 | 🧪 | Potions |
