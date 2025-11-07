@@ -4,6 +4,11 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
+| Section |
+| --- |
+| Advancements |
+| History |
+
 # Advancements
 ## Real Time Mod
 - Name: Real Time Mod
