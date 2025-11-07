@@ -1,4 +1,7 @@
 # Page Index
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 | Section |
 | --- |
 | [Mod Features]() |
@@ -8,6 +11,9 @@
 | [Overlays]() |
 
 # Mod Features
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 ## Game Mechanics
 - `Hemisphere` Toggle between southern and northern hemisphere.
 - `Moon Phase` Customize how long moon phases last.
