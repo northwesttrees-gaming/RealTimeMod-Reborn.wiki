@@ -1,6 +1,9 @@
 > [!IMPORTANT]
 > This page is a Work In Progress for the release of Real Time Mod 2.0.0.
 
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 ## realtimeEnabled
 - When true, the mod will set the **"doDaylightCycle"** to false.
 - When false, the mod will set the **"doDaylightCycle"** to true.
@@ -77,6 +80,9 @@
 | Values | Description |
 | --- | --- |
 | 1 to 9 | Sets the percentage chance (0–100) for a thunderstorm to occur during rain. |
+
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
 
 # History
 - ``2.0.0``
