@@ -3,7 +3,7 @@
 - 🗣️ [Translation]()
 ## Game Elements
 - 🎖️ [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0)
-- 🎭 [Attributes]()
+- 🎭 [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0)
 - 🧊 [Blocks]()
 - 💬 [Commands]()
 - ⚔️ [Damage]()
