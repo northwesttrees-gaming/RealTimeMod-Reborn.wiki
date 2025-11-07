@@ -1,0 +1,31 @@
+# Page Index
+| Section |
+| --- |
+
+# Mod Features
+## Game Mechanics
+- `Hemisphere` Toggle between southern and northern hemisphere.
+- `Moon Phase` Customize how long moon phases last.
+- `Real Time` Game time based on computer time.
+- `Temperature` Survive each seasons temperatures.
+- `Weather` Daily weather and 7 day forecasts.
+- `Game Rules` Customize your game experience with game rules.
+- `Advancements` Unlock a bit of XP and some item rewards the longer you play.
+- `Damage` Custom damage messages when the player dies from temperature.
+- `Attributes` Fortitude attribute helps with temperature moderation.
+- `Serene Seasons` Support for Serene Seasons.
+- `Format Command` Players can customize their personal experience with different format types.
+- `Modding Support` Add support for your own mods using tags and more.
+
+## Items
+- `Fortitude Potions` Craft potions to give more temperature fortitude.
+- `Enchantments` Enchant armor to get bonus temperature fortitude.
+
+## Blocks
+- `Thermostat` Get a blocks local temperature.
+- `Cooler` Cool an area down with a cooler block.
+- `Heater` Warm an area up with a heater block.
+
+## Overlays
+- `Forecast` Get the 7 day forecast and your local temperature.
+- `Fortitude` Get your fortitude stats and your safe temperature range.
