@@ -14,7 +14,7 @@ Mod wiki pages for each kind of mod element can be found below.
 | Icon | Page |
 | --- | --- |
 | 🎖️ | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements) |
-| 🎭 | [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0) |
+| 🎭 | [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes) |
 | 🧊 | Blocks |
 | 💬 | Commands |
 | ⚔️ | Damage |
