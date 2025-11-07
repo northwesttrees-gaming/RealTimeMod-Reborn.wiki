@@ -8,12 +8,12 @@
 | Sections |
 | --- |
 | [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-fortitude) |
-| ┣ [Cold Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-cold-fortitude-attribute) |
-| ┣ [Hot Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-hot-fortitude-attribute) |
-| ┗ [Attribute Conditions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-attribute-conditions) |
-| ◦  ┣ [Armor Type Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-armor-type-fortitude) |
-| ◦  ┣ [Enchantments Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-enchantments-fortitude) |
-| ◦  ┗ [Potion Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-potion-fortitude) |
+| `►` [Cold Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-cold-fortitude-attribute) |
+| `►` [Hot Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-hot-fortitude-attribute) |
+| `►`  [Attribute Conditions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-attribute-conditions) |
+| `► ►` [Armor Type Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-armor-type-fortitude) |
+| `► ►` [Enchantments Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-enchantments-fortitude) |
+| `► ►` [Potion Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-potion-fortitude) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-history)
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude
