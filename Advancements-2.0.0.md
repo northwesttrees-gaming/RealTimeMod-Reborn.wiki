@@ -4,7 +4,8 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
-| Section |
+### Page Sections
+| Sections |
 | --- |
 | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#advancements) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#history) |
