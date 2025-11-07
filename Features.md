@@ -1,5 +1,5 @@
 # Page Index
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
 | Section |
@@ -11,7 +11,7 @@
 | `►` [Overlays](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-overlays) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) Mod Features
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) Game Mechanics
@@ -43,7 +43,7 @@
 - `Fortitude` Get your fortitude stats and your safe temperature range.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) History
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
 - `2.0.0`
