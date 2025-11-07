@@ -1,27 +1,21 @@
 # RTM 2.0.0 | NeoForge 1.21.1
-> [!NOTE]
-> - This mod has been remade from the ground up.
-> - This version is still being developed!
-### MECHANICS
-- Added new time mechanics.
-- Added new weather mechanics.
-- Added new temperature mechanics.
-- Added new moon phase mechanics.
-- Added new hemisphere support.
-- Added support time offset for server time support.
-### BLOCKS
-- Added thermostat block to test local temperature.
-### KEY BINDS
-- Added key bind to open a forecast overlay.
-### COMMANDS
-- Added realtimemod command to help with modding and core mechanics>
-- Added format command to allow players customize their experience.
-### GAME RULES
-- Added several game rule settings that control features about the mod.
-### THIRD PARTY SUPPORT
-- Added passive support for [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons).
-### MORE TO COME
-- ❗ Much more is being worked on, check back later for more changes!
+> [!Note]
+> These changes are for an upcoming release!
+### ADDED
+- Added Forecast and Fortitude overlays
+- Added Forecast and Fortitude overlay key binds
+- Added Real Time, Weather, Temperature, Moon Phase, Hemisphere, and Regional Difficulty mechanics.
+- Added time based advancements.
+- Added game rules to customize the experience.
+- Added fortitude attributes.
+- Added potion, enchantment, and armor type attribute modifiers.
+- Added Cooler, Heater and Thermostat blocks.
+- Added Fortitude potions and enchantments.
+- Added Temperature damage type.
+- Added Format and Real Time Mod commands.
+- Added Real Time Mod creative tab.
+- Added Serene Seasons support.
+- Added potion effects and particles.
 
 # RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
