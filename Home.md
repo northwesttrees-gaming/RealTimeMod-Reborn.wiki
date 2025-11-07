@@ -1,10 +1,33 @@
 ## Welcome to the RealTimeMod Reborn Wiki!
 RealTimeMod Reborn is a Minecraft mod that converts the time of the computer hosting the world into game ticks. The time is adjusted every 15 minutes allowing for accurate time based on the host's time.
 
-## 📕 Real Time Mod 2
-See this page for all wiki pages for Real Time Mod 2.X.X
-- [Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages)
+## ⭐ Common Pages
+Wiki pages for common questions about the mod can be found below.
+| Icon | Page |
+| --- | --- |
+| ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features-2.0.0) |
+| 🗣️ | Translation |
+| 🍁 | Serene Seasons |
 
-## 📗 Real Time Mod 1
-See this page for all wiki pages for Real Time Mod 1.X.X
-- [Real Time Mod 1 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-1.0.0-Pages)
+## 📕 Game Elements
+Mod wiki pages for each kind of mod element can be found below.
+| Icon | Page |
+| --- | --- |
+| 🎖️ | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0) |
+| 🎭 | [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0) |
+| 🧊 | Blocks |
+| 💬 | Commands |
+| ⚔️ | Damage |
+| 📕 | Enchantments |
+| ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0) |
+| ⌨️ | Key Binds |
+| 🖥️ | Overlays |
+| 🧪 | Potions |
+
+## ⚙️ Mechanics
+Wiki pages for mod mechanics can be found below.
+| Icon | Page |
+| --- | --- |
+| 🌡️ | Temperature |
+| ⏰ | Time |
+| 🌦️ | Weather |
