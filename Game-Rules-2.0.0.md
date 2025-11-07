@@ -1,9 +1,6 @@
 > [!IMPORTANT]
 > This page is a Work In Progress for the release of Real Time Mod 2.0.0.
 
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
-| --- |
-
 # Page Index
 | Section |
 | --- |
@@ -14,6 +11,9 @@
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-notes-1) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Game Rules
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) RTM Real Time Enabled
 - Machine name: realtimeEnabled
 - Description: When enabled, the mod becomes active.
