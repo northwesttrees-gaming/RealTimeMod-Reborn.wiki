@@ -76,3 +76,8 @@ Fortitude bonus = roof(Level / 4)
 
 ### Fortitude Potions
 Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 5 will provide 6 degrees difference. Unlike the other effects above this value is not divided by 4.
+
+# History
+- ``2.0.0``
+  - Added the "Cold Fortitude" attribute.
+  - Added the "Hot Fortitude" attribute.
