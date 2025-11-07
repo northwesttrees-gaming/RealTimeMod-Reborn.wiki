@@ -45,6 +45,9 @@ To use the block, it needs to be powered by redstone. Early game a lever can pro
   
 `Sneaking + right-clicking` on the block will decrease the cooling effect.
 
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) Credits
+- Textures were made by Maplesyrupboy
+
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
