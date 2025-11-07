@@ -12,6 +12,7 @@
 | ┣ [Humble Beginnings!](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#humble-beginnings) |
 | ┣ [30 Minute Mastery](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#30-minute-mastery) |
 | ┣ [The Grand 60](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#the-grand-60) |
+| ┣ [Time Blaster](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#time-blaster) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#history) |
 
 # Advancements
