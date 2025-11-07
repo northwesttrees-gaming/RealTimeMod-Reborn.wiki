@@ -10,7 +10,7 @@
 | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-advancements) |
 
 
-# RTM 2.0.0 | NeoForge 1.21.1
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.0.0 | NeoForge 1.21.1
 > [!Note]
 > These changes are for an upcoming release!
 ### ADDED
@@ -29,7 +29,7 @@
 - Added Serene Seasons support.
 - Added potion effects and particles.
 
-# RTM 1.1.0 | NeoForge 1.20.4
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 1.1.0 | NeoForge 1.20.4
 ### ADDED
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
 - Added weather forecast generation for the next 7 days.
@@ -55,7 +55,7 @@
 ### NOTES
 - Custom weather icons can be requested but will require me to manually make and add them to the UI.
 
-# RTM 1.0.0 | NeoForge 1.20.4
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 1.0.0 | NeoForge 1.20.4
 ### ADDED
 - Added the RTM TIME GET public command to get the time of day.
 - Added the RTMA RUN TIME script command which requires op permission level 2.
