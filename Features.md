@@ -1,6 +1,11 @@
 # Page Index
 | Section |
 | --- |
+| [Mod Features]() |
+| [Game Mechanics]() |
+| [Items]() |
+| [Blocks]() |
+| [Overlays]() |
 
 # Mod Features
 ## Game Mechanics
