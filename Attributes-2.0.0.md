@@ -81,3 +81,6 @@ Each potion amplifier level will provide 1 degree C of fortitude. A potion with 
 - ``2.0.0``
   - Added the "Cold Fortitude" attribute.
   - Added the "Hot Fortitude" attribute.
+  - Added fortitude enchantment modifiers for attributes.
+  - Added fortitude potions modifiers for attributes.
+  - Added fortitude armor tag modifiers for attributes.
