@@ -1,3 +1,6 @@
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 ## Real Time Mod
 - Name: Real Time Mod
 - Description: Play for 1 minute!
@@ -93,6 +96,9 @@
 - XP reward: 1000 points
 - Item reward: Netherite armor set
 - Unlock time: 90 days (7,776,000 seconds)
+
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
 
 # History
 - ``2.0.0``
