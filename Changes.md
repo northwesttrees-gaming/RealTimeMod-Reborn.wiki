@@ -15,6 +15,10 @@
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.0.0 | NeoForge 1.21.1
 > [!Note]
 > These changes are for an upcoming release!
+
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 ### ADDED
 - Added Forecast and Fortitude overlays
 - Added Forecast and Fortitude overlay key binds
@@ -32,6 +36,9 @@
 - Added potion effects and particles.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 1.1.0 | NeoForge 1.20.4
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 ### ADDED
 - Added the weather.json that controls default weather and adds support for mods that add custom weather via commands.
 - Added weather forecast generation for the next 7 days.
@@ -58,6 +65,9 @@
 - Custom weather icons can be requested but will require me to manually make and add them to the UI.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 1.0.0 | NeoForge 1.20.4
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 ### ADDED
 - Added the RTM TIME GET public command to get the time of day.
 - Added the RTMA RUN TIME script command which requires op permission level 2.
