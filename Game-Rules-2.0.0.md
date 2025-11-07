@@ -10,6 +10,8 @@
 | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-game-rules) |
 | `►` [RTM Real Time Enabled](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-rtm-real-time-enabled) |
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-notes) |
+| `►` [RTM Offset Minutes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-rtm-offset-minutes) |
+| `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#-notes-1) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Game Rules
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) RTM Real Time Enabled
