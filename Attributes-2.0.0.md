@@ -1,3 +1,6 @@
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 # Fortitude
 ## Cold Fortitude Attribute
 Cold fortitude allows players to adjust there minimum safe temperature range through means such as potions, enchantments, and armor types.
@@ -76,6 +79,9 @@ Fortitude bonus = roof(Level / 4)
 
 ### Fortitude Potions
 Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 5 will provide 6 degrees difference. Unlike the other effects above this value is not divided by 4.
+
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
 
 # History
 - ``2.0.0``
