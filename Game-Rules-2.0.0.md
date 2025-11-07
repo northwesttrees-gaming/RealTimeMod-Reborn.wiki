@@ -7,15 +7,18 @@
 # Page Index
 | Section |
 | --- |
+| [Game Rules]() |
+| `►` [RTM Real Time Enabled]() |
+| `► ►` [Notes]() |
 
-# Game Rules
-## RTM Real Time Enabled
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Game Rules
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) RTM Real Time Enabled
 - Machine name: realtimeEnabled
 - Description: When enabled, the mod becomes active.
 - Category: Updates
 - Type: Logic
 - Default value: true
-### Notes
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Notes
 - When true, the mod will set the **"doDaylightCycle"** to false.
 - When false, the mod will set the **"doDaylightCycle"** to true.
 
