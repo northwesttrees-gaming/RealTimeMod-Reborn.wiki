@@ -12,7 +12,7 @@
 | `►` [Time Of Day](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-time-of-day) |
 | `►` [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-temperature) |
 | `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-usage) |
-| `►` [Credits](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-credots) |
+| `►` [Credits](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-credits) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#page-index) Overview
