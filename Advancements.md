@@ -23,8 +23,9 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements#page-index) Advancements
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
+
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements#page-index) Real Time Mod
 - Name: Real Time Mod
 - Description: Play for 1 minute!
