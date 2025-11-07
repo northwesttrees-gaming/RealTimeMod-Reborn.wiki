@@ -7,4 +7,4 @@ See this page for all wiki pages for Real Time Mod 2.X.X
 
 # Real Time Mod 1
 See this page for all wiki pages for Real Time Mod 1.X.X
-- [Real Time Mod 1 Wiki]()
+- [Real Time Mod 1 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-1.0.0-Pages)
