@@ -1,9 +1,6 @@
 > [!NOTE]
 > This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
 
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
-| --- |
-
 ### Page Index
 | Sections |
 | --- |
@@ -17,6 +14,9 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-history)
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Cold Fortitude Attribute
 Cold fortitude allows players to adjust there minimum safe temperature range through means such as potions, enchantments, and armor types.
 - Default base value: 0
