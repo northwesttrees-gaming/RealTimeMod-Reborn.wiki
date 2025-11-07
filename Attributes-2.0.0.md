@@ -1,7 +1,7 @@
 > [!NOTE]
 > This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
 
-### Page Index
+# Page Index
 | Sections |
 | --- |
 | [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-fortitude) |
