@@ -4,11 +4,11 @@
 
 | Section |
 | --- |
-| [Mod Features]() |
-| `►` [Game Mechanics]() |
-| `►` [Items]() |
-| `►` [Blocks]() |
-| `►` [Overlays]() |
+| [Mod Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-mod-features) |
+| `►` [Game Mechanics](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-game-mechanics) |
+| `►` [Items](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-items) |
+| `►` [Blocks](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-blocks) |
+| `►` [Overlays](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#-overlays) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) Mod Features
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
