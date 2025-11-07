@@ -16,7 +16,7 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
-> [!Note]
+> [!Important]
 > These changes are for an upcoming release!
 
 ### ADDED
