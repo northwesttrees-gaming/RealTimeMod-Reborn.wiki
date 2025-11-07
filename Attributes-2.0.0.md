@@ -4,6 +4,7 @@
 # Page Index
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
+
 | Sections |
 | --- |
 | [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-fortitude) |
