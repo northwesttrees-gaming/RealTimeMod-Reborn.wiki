@@ -97,10 +97,10 @@
 - Item reward: Netherite armor set
 - Unlock time: 90 days (7,776,000 seconds)
 
+# History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
-# History
 - ``2.0.0``
   - Added the "Real Time Mod" advancement.
   - Added the "Humble Beginnings!" advancement.
