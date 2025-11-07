@@ -12,6 +12,7 @@
 | `►` [Time Of Day](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-time-of-day) |
 | `►` [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-temperature) |
 | `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-usage) |
+| `►` [Credits](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-credots) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) Overview
