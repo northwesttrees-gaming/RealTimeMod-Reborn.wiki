@@ -17,7 +17,7 @@
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) Game Mechanics
 - `Hemisphere` Toggle between southern and northern hemisphere.
 - `Moon Phase` Customize how long moon phases last.
-- `Region Difficulty` Customize how hard it is to survive.
+- `Regional Difficulty` Customize how hard it is to survive.
 - `Real Time` Game time based on computer time.
 - `Temperature` Survive each seasons temperatures.
 - `Weather` Daily weather and 7 day forecasts.
@@ -41,3 +41,23 @@
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) Overlays
 - `Forecast` Get the 7 day forecast and your local temperature.
 - `Fortitude` Get your fortitude stats and your safe temperature range.
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features#page-index) History
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| --- |
+
+- `2.0.0`
+  - Added Forecast and Fortitude overlays
+  - Added Forecast and Fortitude overlay key binds
+  - Added Real Time, Weather, Temperature, Moon Phase, Hemisphere, and Regional Difficulty mechanics.
+  - Added time based advancements.
+  - Added game rules to customize the experience.
+  - Added fortitude attributes.
+  - Added potion, enchantment, and armor type attribute modifiers.
+  - Added Cooler, Heater and Thermostat blocks.
+  - Added Fortitude potions and enchantments.
+  - Added Temperature damage type.
+  - Added Format and Real Time Mod commands.
+  - Added Real Time Mod creative tab.
+  - Added Serene Seasons support.
+  - Added potion effects and particles.
