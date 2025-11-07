@@ -16,3 +16,4 @@
 - ⏰ [Time]()
 - 🌦️ [Weather]()
 - 🌡️ [Temperature]()
+- 🍁 [Serene Seasons]()
