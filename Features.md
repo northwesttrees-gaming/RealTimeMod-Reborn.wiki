@@ -5,10 +5,10 @@
 | Section |
 | --- |
 | [Mod Features]() |
-| [Game Mechanics]() |
-| [Items]() |
-| [Blocks]() |
-| [Overlays]() |
+| `►` [Game Mechanics]() |
+| `►` [Items]() |
+| `►` [Blocks]() |
+| `►` [Overlays]() |
 
 # Mod Features
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
