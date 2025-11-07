@@ -13,11 +13,11 @@
 
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.0.0 | NeoForge 1.21.1
-> [!Note]
-> These changes are for an upcoming release!
-
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
+
+> [!Note]
+> These changes are for an upcoming release!
 
 ### ADDED
 - Added Forecast and Fortitude overlays
