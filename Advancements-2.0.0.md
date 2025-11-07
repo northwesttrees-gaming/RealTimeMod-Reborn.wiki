@@ -23,7 +23,7 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#history) |
 
 # Advancements
-## Real Time Mod
+## [▲](Page Index) Real Time Mod
 - Name: Real Time Mod
 - Description: Play for 1 minute!
 - Parent: No Parent Root
