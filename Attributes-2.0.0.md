@@ -9,8 +9,8 @@
 | --- |
 | [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-fortitude) |
 
-# Fortitude
-## Cold Fortitude Attribute
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Cold Fortitude Attribute
 Cold fortitude allows players to adjust there minimum safe temperature range through means such as potions, enchantments, and armor types.
 - Default base value: 0
 - Min value: 0
@@ -18,7 +18,7 @@ Cold fortitude allows players to adjust there minimum safe temperature range thr
 - Sentiment: Positive
 - Scope: Entities and players
 
-## Hot Fortitude Attribute
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Hot Fortitude Attribute
 Cold fortitude allows players to adjust there maximum safe temperature range through means such as potions, enchantments, and armor types.
 - Default base value: 0
 - Min value: 0
@@ -26,7 +26,7 @@ Cold fortitude allows players to adjust there maximum safe temperature range thr
 - Sentiment: Positive
 - Scope: Entities and players
 
-## Attribute Conditions
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Attribute Conditions
 ### Armor Type Fortitude Points
 Armor points are combined for each slot then divided by 4 and rounded up for the final value.
 
@@ -67,7 +67,7 @@ Fortitude bonus = roof(Points / 4)
 | Leggings | -5 | real_time_mod:cold_fortitude/poor | real_time_mod:hot_fortitude/poor |
 | Leggings | -7 | real_time_mod:cold_fortitude/awful | real_time_mod:hot_fortitude/awful |
 
-### Fortitude Enchantments
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude Enchantments
 Each level of enchantment for each armor slot will allow fortitude for 1 degree C.  
 Enchantment points are combined for each slot then divided by 4 and rounded up for the final value.
 
@@ -85,13 +85,13 @@ Total Rounded = 4
 Fortitude bonus = roof(Level / 4)
 ```
 
-### Fortitude Potions
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude Potions
 Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 5 will provide 6 degrees difference. Unlike the other effects above this value is not divided by 4.
 
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
-# History
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
