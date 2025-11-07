@@ -22,13 +22,15 @@
 - When true, the mod will set the **"doDaylightCycle"** to false.
 - When false, the mod will set the **"doDaylightCycle"** to true.
 
-## realtimeOffsetMinutes
-- A value of 60 is one hour.
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) RTM Offset Minutes
+- Machine name: realtimeOffsetMinutes
+- Description: Allows the time to be shifted. Note: On servers, time is based on the host computer’s system clock.
+- Category: Updates
+- Type: Number
+- Default value: 0
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Notes
+- The number is in minutes so 60 minutes per hour.
 - Mainly use to offset the game time to match local time when running off of a server.
-
-| Values | Description |
-| --- | --- |
-| Number in minutes | Allows the time to be shifted. Note: On servers, time is based on the host computer’s system clock. |
 
 ## realtimeTotalMoonDays
 - The moon phase will last for the amount of days set before changing.
