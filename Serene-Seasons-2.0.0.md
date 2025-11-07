@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is updated to mod version 1.2.0.
+> This page is updated to mod version 2.0.0.
 
 # Overview
 If Serene Seasons with the mod id of ``sereneseasons`` is installed then Real Time Mod will make use of the commands for serene seasons to control that mod.
