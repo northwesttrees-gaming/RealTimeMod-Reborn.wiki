@@ -12,6 +12,9 @@
 ## RTM Real Time Enabled
 - Machine name: realtimeEnabled
 - Description: When enabled, the mod becomes active.
+- Category: Updates
+- Type: Logic
+- Default value: true
 ### Notes
 - When true, the mod will set the **"doDaylightCycle"** to false.
 - When false, the mod will set the **"doDaylightCycle"** to true.
