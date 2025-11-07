@@ -34,15 +34,17 @@
 - The number is in minutes so 60 minutes per hour.
 - Mainly use to offset the game time to match local time when running off of a server.
 
-## realtimeTotalMoonDays
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) RTM Total Moon Days
+- Machine name: realtimeTotalMoonDays
+- Description: Sets the number of days for each moon phase. A value of 4 closely matches real life.
+- Category: Updates
+- Type: Number
+- Default value: 4
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules-2.0.0#page-index) Notes
+- Requires the value to be 1 or higher.
 - The moon phase will last for the amount of days set before changing.
-- For example: 4 days will make the moon phase stay the same for 4 days before changing.
 - Set to 4 days to have the moon days act more like real days.
 - Set to 1 day to have the moon days act more like vanilla Minecraft.
-
-| Values | Description |
-| --- | --- |
-| 1 or higher | Sets the number of days for each moon phase. A value of 4 closely matches real life. |
 
 ## realtimeWeatherEnabled
 - When true, the mod will set the **"doWeatherCycle"** to false.
