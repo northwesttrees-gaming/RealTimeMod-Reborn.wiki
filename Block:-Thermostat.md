@@ -9,7 +9,6 @@
 | --- |
 | [Overview](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-overview) |
 | `►` [Crafting](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-crafting) |
-| `►` [Time Of Day](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-time-of-day) |
 | `►` [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-temperature) |
 | `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-usage) |
 | `►` [Credits](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-credits) |
