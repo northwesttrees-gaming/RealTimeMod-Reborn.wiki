@@ -6,6 +6,7 @@
 ## Game Mechanics
 - `Hemisphere` Toggle between southern and northern hemisphere.
 - `Moon Phase` Customize how long moon phases last.
+- `Region Difficulty` Customize how hard it is to survive.
 - `Real Time` Game time based on computer time.
 - `Temperature` Survive each seasons temperatures.
 - `Weather` Daily weather and 7 day forecasts.
