@@ -2,25 +2,25 @@
 > This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
 
 # Page Index
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
 | Sections |
 | --- |
-| [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-fortitude) |
-| `►` [Cold Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-cold-fortitude-attribute) |
-| `►` [Hot Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-hot-fortitude-attribute) |
-| `►`  [Attribute Conditions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-attribute-conditions) |
-| `► ►` [Armor Type Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-armor-type-fortitude) |
-| `► ►` [Enchantments Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-enchantments-fortitude) |
-| `► ►` [Potion Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-potion-fortitude) |
-| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#-history)
+| [Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-fortitude) |
+| `►` [Cold Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-cold-fortitude-attribute) |
+| `►` [Hot Fortitude Attribute](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-hot-fortitude-attribute) |
+| `►`  [Attribute Conditions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-attribute-conditions) |
+| `► ►` [Armor Type Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-armor-type-fortitude) |
+| `► ►` [Enchantments Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-enchantments-fortitude) |
+| `► ►` [Potion Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-potion-fortitude) |
+| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#-history)
 
-# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Fortitude
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Fortitude
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
-## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Cold Fortitude Attribute
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Cold Fortitude Attribute
 Cold fortitude allows players to adjust there minimum safe temperature range through means such as potions, enchantments, and armor types.
 - Default base value: 0
 - Min value: 0
@@ -28,7 +28,7 @@ Cold fortitude allows players to adjust there minimum safe temperature range thr
 - Sentiment: Positive
 - Scope: Entities and players
 
-## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Hot Fortitude Attribute
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Hot Fortitude Attribute
 Hot fortitude allows players to adjust there maximum safe temperature range through means such as potions, enchantments, and armor types.
 - Default base value: 0
 - Min value: 0
@@ -36,8 +36,8 @@ Hot fortitude allows players to adjust there maximum safe temperature range thro
 - Sentiment: Positive
 - Scope: Entities and players
 
-## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Attribute Conditions
-### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Armor Type Fortitude
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Attribute Conditions
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Armor Type Fortitude
 Armor points are combined for each slot then divided by 4 and rounded up for the final value.
 
 ```md
@@ -77,7 +77,7 @@ Fortitude bonus = roof(Points / 4)
 | Leggings | -5 | real_time_mod:cold_fortitude/poor | real_time_mod:hot_fortitude/poor |
 | Leggings | -7 | real_time_mod:cold_fortitude/awful | real_time_mod:hot_fortitude/awful |
 
-### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Enchantments Fortitude
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Enchantments Fortitude
 Each level of enchantment for each armor slot will allow fortitude for 1 degree C.  
 Enchantment points are combined for each slot then divided by 4 and rounded up for the final value.
 
@@ -95,11 +95,11 @@ Total Rounded = 4
 Fortitude bonus = roof(Level / 4)
 ```
 
-### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) Potion Fortitude
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Potion Fortitude
 Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 5 will provide 6 degrees difference. Unlike the other effects above this value is not divided by 4.
 
-# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes-2.0.0#page-index) History
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) History
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
 - ``2.0.0``
