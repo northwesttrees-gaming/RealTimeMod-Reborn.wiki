@@ -102,7 +102,7 @@ Each potion amplifier level will provide 1 degree C of fortitude. A potion with 
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
-- ``2.0.0``
+- `2.0.0`
   - Added the "Cold Fortitude" attribute.
   - Added the "Hot Fortitude" attribute.
   - Added fortitude enchantment modifiers for attributes.
