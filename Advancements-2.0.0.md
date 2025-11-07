@@ -8,18 +8,18 @@
 | Sections |
 | --- |
 | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-advancements) |
-| ┣ [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-real-time-mod) |
-| ┣ [Humble Beginnings!](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-humble-beginnings) |
-| ┣ [30 Minute Mastery](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-30-minute-mastery) |
-| ┣ [The Grand 60](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-the-grand-60) |
-| ┣ [Time Blaster](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-time-blaster) |
-| ┣ [Decade Of Time](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-decade-of-time) |
-| ┣ [The First Night](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-the-first-night) |
-| ┣ [Seven Day Survival](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-seven-day-survival) |
-| ┣ [A Warp In Time](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-a-warp-in-time) |
-| ┣ [Monthly Milestone](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-monthly-milestone) |
-| ┣ [Warp Drive](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-warp-drive) |
-| ┗ [Time Hibernation](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-time-hibernation) |
+| `►` [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-real-time-mod) |
+| `►` [Humble Beginnings!](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-humble-beginnings) |
+| `►` [30 Minute Mastery](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-30-minute-mastery) |
+| `►` [The Grand 60](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-the-grand-60) |
+| `►` [Time Blaster](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-time-blaster) |
+| `►` [Decade Of Time](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-decade-of-time) |
+| `►` [The First Night](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-the-first-night) |
+| `►` [Seven Day Survival](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-seven-day-survival) |
+| `►` [A Warp In Time](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-a-warp-in-time) |
+| `►` [Monthly Milestone](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-monthly-milestone) |
+| `►` [Warp Drive](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-warp-drive) |
+| `►` [Time Hibernation](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-time-hibernation) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#page-index) Advancements
