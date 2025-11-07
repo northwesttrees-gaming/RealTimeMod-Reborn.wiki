@@ -7,7 +7,7 @@
 | Section |
 | --- |
 | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#advancements) |
-| History |
+| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#history) |
 
 # Advancements
 ## Real Time Mod
