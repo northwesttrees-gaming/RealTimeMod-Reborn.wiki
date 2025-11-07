@@ -9,5 +9,5 @@ Below are the block pages for the mod.
 | Icon | Page |
 | --- | --- |
 | 🧊 | [Cooler](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler) |
-| 🔥 | Heater |
+| 🔥 | [Heater](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater) |
 | 🌡️ | Thermostat |
