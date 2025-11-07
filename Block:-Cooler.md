@@ -7,12 +7,12 @@
 
 | Sections |
 | --- |
-| [Overview](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
-| `►` [Crafting](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
-| `►` [Time Of Day](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
-| `►` [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
-| `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
-| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Overview](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-overview) |
+| `►` [Crafting](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-crafting) |
+| `►` [Time Of Day](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-time-of-day) |
+| `►` [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-temperature) |
+| `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-usage) |
+| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) Overview
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -48,3 +48,10 @@ To use the block, it needs to be powered by redstone. Early game a lever can pro
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
+
+- `2.0.0`
+  - Added the cooler block.
+  - Added the cooler block crafting recipe.
+  - Added player/entity cooling mechanics to the block.
+  - Added right-click mechanics to control the temperature.
+  - Added support for time of day buffering for temperature.
