@@ -93,3 +93,18 @@
 - XP reward: 1000 points
 - Item reward: Netherite armor set
 - Unlock time: 90 days (7,776,000 seconds)
+
+# History
+- ``2.0.0``
+  - Added the "Real Time Mod" advancement.
+  - Added the "Humble Beginnings!" advancement.
+  - Added the "30 Minute Mastery" advancement.
+  - Added the "The Grand 60" advancement.
+  - Added the "Time Blaster" advancement.
+  - Added the "Decade Of Time" advancement.
+  - Added the "The First Night" advancement.
+  - Added the "Seven Day Survival" advancement.
+  - Added the "A Warp In Time" advancement.
+  - Added the "Monthly Milestone" advancement.
+  - Added the "Warp Drive" advancement.
+  - Added the "Time Hibernation" advancement.
