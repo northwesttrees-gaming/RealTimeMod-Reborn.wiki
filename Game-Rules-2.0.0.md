@@ -4,13 +4,17 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Wiki-2.0.0-Pages) |
 | --- |
 
-## realtimeEnabled
+# Page Index
+| Section |
+| --- |
+
+# Game Rules
+## RTM Real Time Enabled
+- Machine name: realtimeEnabled
+- Description: When enabled, the mod becomes active.
+### Notes
 - When true, the mod will set the **"doDaylightCycle"** to false.
 - When false, the mod will set the **"doDaylightCycle"** to true.
-
-| Values | Description |
-| --- | --- |
-| true / false | When enabled, the mod becomes active. |
 
 ## realtimeOffsetMinutes
 - A value of 60 is one hour.
