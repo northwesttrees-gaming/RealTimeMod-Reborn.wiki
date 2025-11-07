@@ -8,7 +8,8 @@
 | Sections |
 | --- |
 | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#advancements) |
-| ┣ [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#real-time-mod)
+| ┣ [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#real-time-mod) |
+| ┣ [Humble Beginnings!](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#humble-beginnings)
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements-2.0.0#history) |
 
 # Advancements
