@@ -25,7 +25,7 @@
 💬 I personally test using my personal server hosted with [Rebel Tech Studios](https://rebeltechstudios.com/). The Minecraft servers with them have proven to run this mod really well.  
 
 ### ❓ Can I suggest a feature?  
-💬 Yep, share your suggestion on the [Ideas discussion](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/discussions/categories/ideas) thread here on discord and I may add it in the future.
+💬 Yep, share your suggestion on the [Ideas discussion](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/discussions/categories/ideas) thread here on Github and I may add it in the future.
 
 ### ❓ How much memory should I have?  
 💬 With serene seasons installed the the mods alone take 1GB of memory. Make sure that you also calculate the needed memory per player when running your server. Clients should also have at least 2GB of Memory for their hardware.  
