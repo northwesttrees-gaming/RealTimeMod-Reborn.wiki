@@ -1,5 +1,5 @@
 ## Welcome to the RealTimeMod Reborn Wiki!
-RealTimeMod Reborn is a Minecraft mod that converts the time of the computer hosting the world into game ticks. The time is adjusted every 15 minutes allowing for accurate time based on the host's time.
+Real Time Mod is a mod that make the game time, the same time as the computer time. Though this mod can do way more recently from adding temperature to your survival experience to forecasting weather and adjusting moon phases. The mod is highly customizable and easy to use.
 
 | Icon | ⭐ Common Page | Icon | 📕 Game Elements Pages | Icon | ⚙️ Mechanics Pages |
 | --- | --- | --- | --- | --- | --- |
