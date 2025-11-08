@@ -22,7 +22,7 @@ Mod wiki pages for each kind of mod element can be found below.
 | ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules) |
 | ⌨️ | Key Binds |
 | 🖥️ | Overlays |
-| 🧪 | Potions |
+| 🧪 | [Potions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Potions) |
 
 ## ⚙️ Mechanics
 Wiki pages for mod mechanics can be found below.
