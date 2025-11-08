@@ -1,6 +1,8 @@
-## Welcome to the RealTimeMod Reborn Wiki!
-Real Time Mod is a mod that make the game time, the same time as the computer time. Though this mod can do way more recently from adding temperature to your survival experience to forecasting weather and adjusting moon phases. The mod is highly customizable and easy to use.
+# Official Real Time Mod Wiki
+## About The Mod
+RealTimeMod syncs your in-game time with your computer’s real-world clock—bringing a new layer of realism to your gameplay. But it doesn’t stop there! The mod now adds dynamic temperature, weather forecasting, and moon phase adjustments to enhance your survival experience. It’s highly customizable, lightweight, and easy to use, giving you full control over how immersive your world feels.
 
+## Wiki Pages
 | Icon | ⭐ Common Page | Icon | 📕 Game Elements Pages | Icon | ⚙️ Mechanics Pages |
 | --- | --- | --- | --- | --- | --- |
 | 📝 | [Cangelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes) | 🎖️ | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements) | 🌡️ | Temperature |
