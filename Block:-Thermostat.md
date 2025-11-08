@@ -18,7 +18,9 @@
 | [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
-The Thermostat block can get the local temperature of without the modified cooler or heater effect.
+The Thermostat block can get the local temperature of without the modified cooler or heater effect.  
+  
+This block requires any pickaxe to break the block.
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#page-index) Crafting
 ![Crafting Recipe](https://raw.githubusercontent.com/northwesttrees-gaming/RealTimeMod-Reborn/refs/heads/main/wiki/recipes/crafting/thermostat_crafting_recipe.png)
