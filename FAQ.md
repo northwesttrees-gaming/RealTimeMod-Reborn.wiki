@@ -29,3 +29,6 @@
 
 ### ❓ How much memory should I have?  
 💬 With serene seasons installed the the mods alone take 1GB of memory. Make sure that you also calculate the needed memory per player when running your server. Clients should also have at least 2GB of Memory for their hardware.  
+
+### ❓ Does the mod have a Discord community?  
+💬 I do have a public community, it's a multi use discord server but I have a thread under [MCreator Mod Pages](https://discord.com/channels/1152443964067164222/1429261143217668147) which I post updates and sneak peaks about upcoming changes. This is also a good place to give feedback and ask questions too.
