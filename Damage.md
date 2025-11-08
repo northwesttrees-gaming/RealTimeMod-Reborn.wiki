@@ -22,6 +22,8 @@
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage#page-index) Frostbite
 ### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage#page-index) Death Properties
+These are the damage properties for this damage type.
+
 | Property | Value |
 | --- | --- |
 | Exhaustion | 0.1 |
@@ -39,6 +41,8 @@ These messages are displayed when the player dies in specific ways.
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage#page-index) Heatstroke
 ### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage#page-index) Death Properties
+These are the damage properties for this damage type.
+
 | Property | Value |
 | --- | --- |
 | Exhaustion | 0.1 |
