@@ -5,7 +5,7 @@ RealTimeMod Reborn is a Minecraft mod that converts the time of the computer hos
 Wiki pages for common questions about the mod can be found below.
 | Icon | Page |
 | --- | --- |
-| 📕 | [Cangelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
+| 📝 | [Cangelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
 | ❓ | [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ) |
 | ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) |
 | 🐞 | [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues) |
