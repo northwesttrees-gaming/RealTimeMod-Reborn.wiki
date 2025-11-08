@@ -8,6 +8,7 @@ Wiki pages for common questions about the mod can be found below.
 | 📕 | [Cangelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes)
 | ❓ | [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ) |
 | ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) |
+| 🐞 | [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues) |
 | 🗣️ | Translation |
 | 🍁 | [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons) |
 
