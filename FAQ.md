@@ -4,7 +4,7 @@
 
 | Sections |
 | --- |
-| [Frequently Asked Questions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#frequently-asked-questions) |
+| [Frequently Asked Questions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-frequently-asked-questions) |
 | `►` [Why is it dark at X time?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-why-is-it-dark-at-x-time) |
 | `►` [When playing on a server the time is not correct, why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-when-playing-on-a-server-the-time-is-not-correct-why) |
 | `►` [I have extreme lag when using this mod why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-i-have-extreme-lag-when-using-this-mod-why) |
