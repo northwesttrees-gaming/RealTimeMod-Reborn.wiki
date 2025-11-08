@@ -5,3 +5,9 @@
 - ### ⭐ [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features)
 - ### 🐞 [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues)
 - ### 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
+
+# Download Sites
+| | |
+| --- | --- |
+| 🔥 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/real-time-mod) |
+| 🧩 | [MCreator](https://mcreator.net/modification/82144/real-time-mod) |
