@@ -96,7 +96,9 @@ Fortitude bonus = roof(Level / 4)
 ```
 
 ### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) Potion Fortitude
-Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 5 will provide 6 degrees difference. Unlike the other effects above this value is not divided by 4.
+Each potion amplifier level will provide 1 degree C of fortitude. A potion with an amplifier of 4 will provide 5 degrees difference. Unlike the other effects above this value is not divided by 4.  
+  
+You can read more about these potions on the [Frost-Resistance](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Potion:-Frost-Resistance) and [Heat-Resistance](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Potion:-Heat-Resistance) wiki pages.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
