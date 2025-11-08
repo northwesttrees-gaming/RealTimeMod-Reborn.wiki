@@ -19,7 +19,9 @@
 | [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
-The heater acts much like an real life heater, it increases the local temperature for players and entities within a 32 block radius from the block.
+The heater acts much like an real life heater, it increases the local temperature for players and entities within a 32 block radius from the block.  
+  
+This block requires any pickaxe to break the block.
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#page-index) Crafting
 ![Crafting Recipe](https://raw.githubusercontent.com/northwesttrees-gaming/RealTimeMod-Reborn/refs/heads/main/wiki/recipes/crafting/heater_crafting_recipe.png)
