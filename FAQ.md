@@ -5,16 +5,16 @@
 | Sections |
 | --- |
 | [Frequently Asked Questions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-frequently-asked-questions) |
-| `►` [Why is it dark at X time?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-why-is-it-dark-at-x-time) |
-| `►` [When playing on a server the time is not correct, why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-when-playing-on-a-server-the-time-is-not-correct-why) |
-| `►` [I have extreme lag when using this mod why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-i-have-extreme-lag-when-using-this-mod-why) |
-| `►` [Is the mod server-side only?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-is-the-mod-server-side-only) |
-| `►` [Can I use this mod in my mod pack?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-can-i-use-this-mod-in-my-mod-pack) |
-| `►` [Can you add support for X Mod?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-can-you-add-support-for-x-mod) |
-| `►` [Can you suggest a good server host?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-can-you-add-support-for-x-mod) |
-| `►` [Can I suggest a feature?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-can-i-suggest-a-feature) |
-| `►` [How much memory should I have?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-how-much-memory-should-i-have) |
-| `►` [Does the mod have a Discord community?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-does-the-mod-have-a-discord-community) |
+| `►` [Why is it dark at X time?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--why-is-it-dark-at-x-time) |
+| `►` [When playing on a server the time is not correct, why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--when-playing-on-a-server-the-time-is-not-correct-why) |
+| `►` [I have extreme lag when using this mod why?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--i-have-extreme-lag-when-using-this-mod-why) |
+| `►` [Is the mod server-side only?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--is-the-mod-server-side-only) |
+| `►` [Can I use this mod in my mod pack?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--can-i-use-this-mod-in-my-mod-pack) |
+| `►` [Can you add support for X Mod?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--can-you-add-support-for-x-mod) |
+| `►` [Can you suggest a good server host?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--can-you-add-support-for-x-mod) |
+| `►` [Can I suggest a feature?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--can-i-suggest-a-feature) |
+| `►` [How much memory should I have?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--how-much-memory-should-i-have) |
+| `►` [Does the mod have a Discord community?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#--does-the-mod-have-a-discord-community) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#page-index) Frequently Asked Questions
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
