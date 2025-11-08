@@ -9,7 +9,7 @@ Wiki pages for common questions about the mod can be found below.
 | ❓ | [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ) |
 | ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) |
 | 🗣️ | Translation |
-| 🍁 | Serene Seasons |
+| 🍁 | [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons) |
 
 ## 📕 Game Elements
 Mod wiki pages for each kind of mod element can be found below.
