@@ -19,7 +19,9 @@
 | [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
-The cooler acts much like an air conditioner, it lowers the local temperature for players and entities within a 32 block radius from the block.
+The cooler acts much like an air conditioner, it lowers the local temperature for players and entities within a 32 block radius from the block.  
+  
+This block requires any pickaxe to break the block.
 
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler#page-index) Crafting
 ![Crafting Recipe](https://raw.githubusercontent.com/northwesttrees-gaming/RealTimeMod-Reborn/refs/heads/main/wiki/recipes/crafting/cooler_crafting_recipe.png)
