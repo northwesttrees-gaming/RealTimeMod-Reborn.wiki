@@ -2,7 +2,7 @@
 > This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
 
 # Page Index
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 | Sections |
@@ -16,7 +16,7 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#page-index) Overview
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 The heater acts much like an real life heater, it increases the local temperature for players and entities within a 32 block radius from the block.
@@ -50,7 +50,7 @@ To use the block, it needs to be powered by redstone. Early game a lever can pro
 - Textures were made by Maplesyrupboy
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater#page-index) History
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 - `2.0.0`
