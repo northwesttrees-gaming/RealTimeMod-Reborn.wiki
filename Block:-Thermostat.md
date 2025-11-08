@@ -2,7 +2,7 @@
 > This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
 
 # Page Index
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 | Sections |
@@ -15,7 +15,7 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#page-index) Overview
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 The Thermostat block can get the local temperature of without the modified cooler or heater effect.
@@ -41,7 +41,7 @@ The block's texture will update based on the temperature of the block.
 - Textures were made by Maplesyrupboy
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat#page-index) History
-| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
 
 - `2.0.0`
