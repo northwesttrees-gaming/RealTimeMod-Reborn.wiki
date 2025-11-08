@@ -7,7 +7,7 @@
 - ### 🍁 [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons)
 
 # Download Sites
-| | |
+| Icon | Site |
 | --- | --- |
 | 🔥 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/real-time-mod) |
 | 🧩 | [MCreator](https://mcreator.net/modification/82144/real-time-mod) |
