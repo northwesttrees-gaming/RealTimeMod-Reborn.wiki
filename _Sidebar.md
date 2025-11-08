@@ -1,6 +1,6 @@
 ## Download Sites
-- 🔥 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/real-time-mod) |
-- 🧩 | [MCreator](https://mcreator.net/modification/82144/real-time-mod) |
+- 🔥 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/real-time-mod)
+- 🧩 [MCreator](https://mcreator.net/modification/82144/real-time-mod)
 
 ## Common Pages
 | Icon | Wiki Page |
