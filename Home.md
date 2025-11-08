@@ -17,7 +17,7 @@ Mod wiki pages for each kind of mod element can be found below.
 | 🎭 | [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes) |
 | 🧊 | [Blocks](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | 💬 | [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands) |
-| ⚔️ | Damage |
+| ⚔️ | [Damage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage) |
 | 📕 | Enchantments |
 | ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules) |
 | ⌨️ | Key Binds |
