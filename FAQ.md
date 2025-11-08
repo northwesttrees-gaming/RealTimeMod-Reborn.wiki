@@ -1,4 +1,7 @@
 # Page Index
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 | Sections |
 | --- |
 | [Frequently Asked Questions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#frequently-asked-questions) |
@@ -14,6 +17,9 @@
 | `►` [Does the mod have a Discord community?](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#-does-the-mod-have-a-discord-community) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#page-index) Frequently Asked Questions
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 ## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ#page-index) ❓ Why is it dark at X time?  
 💬 This is due to how the game is coded. The hour will be the correct time.  
   
