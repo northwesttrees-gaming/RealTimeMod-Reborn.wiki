@@ -10,7 +10,7 @@ RealTimeMod syncs your in-game time with your computer’s real-world clock—br
 | ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) | 🧊 | [Blocks](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) | 🌦️ | Weather |
 | 🐞 | [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues) | 💬 | [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands) | | |
 | 🍁 | [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons) | ⚔️ | [Damage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage) | | |
-| | | 📕 | Enchantments | | |
+| | | 📕 | [Enchantments](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments) | | |
 | | | ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules) | | |
 | | | ⌨️ | [Key Binds](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds) | | |
 | | | 🖥️ | Overlays | | |
