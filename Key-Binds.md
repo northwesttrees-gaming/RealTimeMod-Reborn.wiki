@@ -7,10 +7,10 @@
 
 | Section |
 | --- |
-| [Key Binds](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Bindss#-key-binds) |
-| `►` [Show Forecast](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Bindss#-show-forecast) |
-| `►` [Show Fortitude Stats](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Bindss#-show-fortitude-stats) |
-| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Bindss#-history) |
+| [Key Binds](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds#-key-binds) |
+| `►` [Show Forecast](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds#-show-forecast) |
+| `►` [Show Fortitude Stats](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds#-show-fortitude-stats) |
+| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds#page-index) Key Binds
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
