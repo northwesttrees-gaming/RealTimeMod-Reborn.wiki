@@ -12,7 +12,7 @@
 | `► ►` [Properties](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#-properties) |
 | `►` [Desert Fortitude](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#-desert-fortitude) |
 | `► ►` [Properties](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#-properties-1) |
-| [Enchantments](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#-history) |
+| [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments#page-index) Enchantments
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
