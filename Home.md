@@ -13,5 +13,5 @@ RealTimeMod syncs your in-game time with your computer’s real-world clock—br
 | | | 📕 | [Enchantments](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments) | | |
 | | | ⚙️ | [Game Rules](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules) | | |
 | | | ⌨️ | [Key Binds](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Key-Binds) | | |
-| | | 🖥️ | Overlays | | |
+| | | 🖥️ | [Overlays](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Overlays) | | |
 | | | 🧪 | [Potions](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Potions) | | |
