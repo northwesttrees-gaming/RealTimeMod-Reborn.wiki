@@ -7,12 +7,12 @@
 
 | Sections |
 | --- |
-| [Real Time Mod 2.0.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-2.0.0) |
+| [Real Time Mod 2.0.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-200) |
 | `►` [Server Console](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-server-console) |
 | `►` [Client Performance](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-client-performance) |
-| [Real Time Mod 1.2.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-1.2.0) |
+| [Real Time Mod 1.2.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-120) |
 | `►` [Game Setting Time Offset](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-game-setting-time-offset) |
-| [Real Time Mod 1.1.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-1.1.0) |
+| [Real Time Mod 1.1.0](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-real-time-mod-110) |
 | `►` [Moon Phases](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#-moon-phases) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues#page-index) Real Time Mod 2.0.0
