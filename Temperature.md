@@ -181,6 +181,29 @@ Else
 | -57 and below | 4 C (39.2 F) |
 
 ### Nether
+The nether has it's own tag and math, though it's way simpler than the overworld. The deeper you go the hotter it gets.  
+  
+```
+Biome tag: real_time_mod:position_temperature_nether
+```
+
+```
+Math:
+clampY = 122 Min (5 Max Level)
+Temperature = floor(12 - (((clampY - 5) / 117) * 8))
+```
+
+| Y Level | Temperature |
+| --- | --- |
+| 108 and above | 4 C |
+| 93 to 107 | 5 C |
+| 79 to 92 | 6 C |
+| 64 to 78 | 7 C |
+| 49 to 63 | 8 C |
+| 35 to 48 | 9 C |
+| 20 to 34 | 10 C |
+| 6 to 19 | 11 C |
+| 5 and below | 12 C |
 
 ### End
 
