@@ -2,7 +2,7 @@
 > This page is updated to mod version 2.0.0.
 
 # Overview
-If Serene Seasons with the mod id of ``sereneseasons`` is installed then Real Time Mod will make use of the commands for serene seasons to control that mod.
+If Serene Seasons with the mod id of ``sereneseasons`` is installed then Real Time Mod will make use of the commands and game rules for serene seasons to control that mod.
 
 # Installation Notes
 When installing [Serene Seasons](https://www.curseforge.com/minecraft/mc-mods/serene-seasons) you will also need [Glitch Core](https://www.curseforge.com/minecraft/mc-mods/glitchcore) for dependency mod to get Serene Seasons running.  
