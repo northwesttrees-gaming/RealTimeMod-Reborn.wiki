@@ -1,3 +1,9 @@
+# Real Time Mod 2.0.0
+### Server Console
+We are aware of server consoles printing out messages to logs, this far as we can tell has no impact on the performance of the mod or the mod working, it's safe to ignore the messages. We are not able to find a solution for it at this current point in time but we hope that it will fix it's self when we port the mod to future versions of MCreator.
+
+### Client Performance
+The mod may lag on computers or servers with not enough memory or CPU power, please keep this in mind before you use the mod, we can't resolve this issue due to how things need to be set up and how the game works. Our target audience is for people with computers that can handle modding and by no means do we suggest to anyone that has older hardware to try use this mod. If you do so it's at your own expense, we won't be liable for any hardware problems you may experience.
 
 # Real Time Mod 1.2.0
 ### Game Setting Time Offset
