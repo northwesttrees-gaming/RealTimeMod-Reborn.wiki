@@ -25,12 +25,12 @@ Seasons are broken up into months as there are 12 season types for Serene Season
 - late_winter
 
 # Hemisphere Support
-Depending on the setting in the ``game_settings.json`` for ``hemisphere`` the seasons will run differently.  
+Depending on the setting in the game rule that controls the hemisphere the seasons will run differently.  
 Seasons follow the [meteorological season](https://en.wikipedia.org/wiki/Season#Meteorological) format which is listed below.
 
 ## Meteorological Seasons
 ### Northern Season
-When the ``hemisphere`` setting is set to ``northern`` the seasons will be in this order.
+When the southern hemisphere game rule is false, the northern season system will be used.
 | Season | Start date | End date |
 | --- | --- | --- |
 | Early Spring | March 1st | March 31st |
@@ -47,7 +47,7 @@ When the ``hemisphere`` setting is set to ``northern`` the seasons will be in th
 | Late Winter | February 1st | February 28th/29th |
 
 ### Southern Season
-When the ``hemisphere`` setting is set to ``southern`` the seasons will be in this order.
+When the southern hemisphere game rule is true, the northern season system will be used.
 | Season | Start date | End date |
 | --- | --- | --- |
 | Early Spring | September 1st | September 30st |
