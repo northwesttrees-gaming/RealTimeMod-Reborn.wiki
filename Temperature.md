@@ -183,3 +183,6 @@ Else
 ### Nether
 
 ### End
+
+## Biome
+## Fluid
