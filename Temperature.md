@@ -157,6 +157,7 @@ Else If ≥ -64
 Else
   Temperature = -4
 ```
+
 | Y Level | Temperature |
 | --- | --- |
 | 320 and above | -7 C (19.4 F) |
@@ -195,17 +196,37 @@ Temperature = floor(12 - (((clampY - 5) / 117) * 8))
 
 | Y Level | Temperature |
 | --- | --- |
-| 108 and above | 4 C |
-| 93 to 107 | 5 C |
-| 79 to 92 | 6 C |
-| 64 to 78 | 7 C |
-| 49 to 63 | 8 C |
-| 35 to 48 | 9 C |
-| 20 to 34 | 10 C |
-| 6 to 19 | 11 C |
-| 5 and below | 12 C |
+| 108 and above | 4 C (39.2 F)|
+| 93 to 107 | 5 C (41.0 F) |
+| 79 to 92 | 6 C (42.8 F) |
+| 64 to 78 | 7 C (44.6 F) |
+| 49 to 63 | 8 C (46.4 F) |
+| 35 to 48 | 9 C (48.2 F) |
+| 20 to 34 | 10 C (50.0 F) |
+| 6 to 19 | 11 C (51.8 F) |
+| 5 and below | 12 C (53.6 F) |
 
 ### End
+The end also has it's own biome tag, it's much the same way as the nether, just goes one direction though it gets colder the higher the Y level is.
+
+```
+Biome tag: real_time_mod:position_temperature_end
+```
+
+```
+Math:
+clampY = 160 Min (0 Max Level)
+Temperature = floor(-7 - ((clampY / 160) * 5))
+```
+
+| Y Level | Temperature |
+| --- | --- |
+| 31 or below | -7 C (19.4 F) |
+| 32 to 63 | -8 C (17.6 F) |
+| 64 to 95 | -9 C (15.8 F) |
+| 96 to 127 | -10 C (14.0 F) |
+| 128 to 159 | -11 C (12.2 F) |
+| 160 and up | -12 C (10.4 F) |
 
 ## Biome
 ## Fluid
