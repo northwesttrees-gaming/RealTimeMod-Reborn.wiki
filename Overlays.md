@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
+> This page reflects the latest version of Real Time Mod ``2.1.0`` and up.
 
 # Page Index
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -76,10 +76,13 @@ This does not show the current temperature but rather the highest temperature an
 
 ## Weather Icons
 Biomes can be tagged to give them specific weather icons. Below are the full list of valid tags.
-| Icon set | Tag |
-| --- | --- |
-| Dry | real_time_mod:dry_biome_forecast |
-| Wet | real_time_mod:wet_biome_forecast |
+| Icon set | Tag | Version |
+| --- | --- | --- |
+| Dry | real_time_mod:dry_biome_forecast |  2.0.0 and up |
+| End | real_time_mod:end_biome_forecast | 2.1.0 and up |
+| Nether | real_time_mod:nether_biome_forecast | 2.1.0 and up |
+| Snowy | real_time_mod:wet_biome_forecast | 2.1.0 and up |
+| Wet | real_time_mod:wet_biome_forecast | 2.0.0 and up |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Overlays#page-index) Fortitude Stats
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
