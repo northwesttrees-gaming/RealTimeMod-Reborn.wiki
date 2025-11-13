@@ -34,6 +34,8 @@
 - Added Real Time Mod creative tab.
 - Added Serene Seasons support.
 - Added potion effects and particles.
+- Updated the official wiki.
+- Fixed several issues.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 1.1.0 | NeoForge 1.20.4
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
