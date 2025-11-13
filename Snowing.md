@@ -10,7 +10,7 @@
 | [Overview](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Snowing#-overview) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Snowing#-history) |
 
-# Overview
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Snowing#page-index) Overview
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
@@ -25,7 +25,7 @@ This is directly linked to mechanics that need to check if the biome can snow at
 | Taiga biomes | 160 and up | real_time_mod:snows_like_taiga | 2.0.0 and up |
 | Old growth pine taiga biomes | 200 and up | real_time_mod:snows_like_old_growth_pine_taiga | 2.1.0 and up |
 
-# History
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Snowing#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
