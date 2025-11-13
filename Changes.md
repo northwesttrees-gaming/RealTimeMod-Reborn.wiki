@@ -7,6 +7,7 @@
 
 | Sections |
 | --- |
+| [RTM 2.3.0 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-230--neoforge-1218) |
 | [RTM 2.2.0 - NeoForge 1.21.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-220--neoforge-1214) |
 | [RTM 2.1.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-210--neoforge-1211) |
 | [RTM 2.0.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-200--neoforge-1211) |
