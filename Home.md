@@ -7,7 +7,7 @@ RealTimeMod syncs your in-game time with your computer’s real-world clock—br
 | --- | --- | --- | --- | --- | --- |
 | 📝 | [Cangelogs](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes) | 🎖️ | [Advancements](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Advancements) | 🌡️ | [Temperature](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Temperature) |
 | ❓ | [FAQ](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/FAQ) | 🎭 | [Attributes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Attributes) | ⏰ | [Time](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Time) |
-| ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) | 🧊 | [Blocks](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) | 🌦️ | Weather |
+| ⭐ | [Features](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Features) | 🧊 | [Blocks](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) | 🌦️ | [Weather](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Weather) |
 | 🐞 | [Known Issues](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Known-Issues) | 💬 | [Commands](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands) | | |
 | 🍁 | [Serene Seasons](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Serene-Seasons) | ⚔️ | [Damage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Damage) | | |
 | | | 📕 | [Enchantments](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Enchantments) | | |
