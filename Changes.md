@@ -13,7 +13,7 @@
 | [RTM 1.1.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-110--neoforge-1204) |
 | [RTM 1.0.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-100--neoforge-1204) |
 
-# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.0 | NeoForge 1.21.1
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.0 | NeoForge 1.21.4
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
