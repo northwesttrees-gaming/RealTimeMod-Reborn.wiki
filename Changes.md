@@ -17,7 +17,7 @@
 | --- |
 
 ### ADDED
-- Added tag support for old growth pine taiga biomes.
+- Added biome tag support for snowing mechanics for the old growth pine taiga biomes.
 - Added biome tags for end, nether, and snowy for forecast weather icons.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.0.0 | NeoForge 1.21.1
