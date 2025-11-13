@@ -127,3 +127,5 @@ The temperature is calculated in the players preferred format unlike the point f
 
 - `2.0.0`
   - Added the forecast and fortitude stats overlay.
+- `2.1.0`
+  - Added biome tags for end, nether, and snowy for forecast weather icons.
