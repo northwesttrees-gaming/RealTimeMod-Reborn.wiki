@@ -74,6 +74,13 @@ Below the moon phase there is the minimum and maximum temperature values for tha
   
 This does not show the current temperature but rather the highest temperature and the lowest temperature for that day.
 
+## Weather Icons
+Biomes can be tagged to give them specific weather icons. Below are the full list of valid tags.
+| Icon set | Tag |
+| --- | --- |
+| Dry | real_time_mod:dry_biome_forecast |
+| Wet | real_time_mod:wet_biome_forecast |
+
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Overlays#page-index) Fortitude Stats
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
