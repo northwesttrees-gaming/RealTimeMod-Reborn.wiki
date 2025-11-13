@@ -21,7 +21,7 @@
 > This is for a upcoming release
 
 ### ADDED
-- Ported the mod to NeoForge 1.21.4
+- Ported 2.1.0 to NeoForge 1.21.4
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.1.0 | NeoForge 1.21.1
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
