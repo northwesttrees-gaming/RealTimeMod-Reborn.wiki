@@ -23,9 +23,6 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
-> [!Important]
-> These changes are for an upcoming release!
-
 ### ADDED
 - Added Forecast and Fortitude overlays
 - Added Forecast and Fortitude overlay key binds
