@@ -11,6 +11,13 @@
 | [RTM 1.1.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-110--neoforge-1204) |
 | [RTM 1.0.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-100--neoforge-1204) |
 
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.1.0 | NeoForge 1.21.1
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+### ADDED
+- Added tag support for old growth pine taiga biomes.
+- Added biome tags for end, nether, and snowy for forecast weather icons.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.0.0 | NeoForge 1.21.1
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
