@@ -18,9 +18,6 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
-> [!IMPORTANT]
-> This is for a upcoming release
-
 ### Changes
 - Ported 2.2.0 to NeoForge 1.21.8
 - Tested port for a few hours.
