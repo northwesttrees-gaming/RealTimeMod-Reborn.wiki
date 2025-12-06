@@ -7,12 +7,24 @@
 
 | Sections |
 | --- |
+| [RTM 2.3.2 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-232--neoforge-1218) |
+| [RTM 2.3.1 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-231--neoforge-1218) |
 | [RTM 2.3.0 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-230--neoforge-1218) |
+| [RTM 2.2.2 - NeoForge 1.21.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-222--neoforge-1214) |
+| [RTM 2.2.1 - NeoForge 1.21.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-221--neoforge-1214) |
 | [RTM 2.2.0 - NeoForge 1.21.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-220--neoforge-1214) |
 | [RTM 2.1.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-210--neoforge-1211) |
 | [RTM 2.0.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-200--neoforge-1211) |
 | [RTM 1.1.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-110--neoforge-1204) |
 | [RTM 1.0.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-100--neoforge-1204) |
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.3.1 | NeoForge 1.21.8
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+### Changes
+- Fixed issue with weather not updating during the winter.
+- Fixed moon phases not updating in some cases.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.3.0 | NeoForge 1.21.8
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -21,6 +33,15 @@
 ### Changes
 - Ported 2.2.0 to NeoForge 1.21.8
 - Tested port for a few hours.
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.2 | NeoForge 1.21.4
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.1 | NeoForge 1.21.4
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.0 | NeoForge 1.21.4
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
