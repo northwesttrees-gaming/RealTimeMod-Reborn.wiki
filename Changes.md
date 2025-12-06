@@ -18,6 +18,15 @@
 | [RTM 1.1.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-110--neoforge-1204) |
 | [RTM 1.0.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-100--neoforge-1204) |
 
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.3.2 | NeoForge 1.21.8
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+### Changes
+- Split some variables to have both client and server side variables.
+- Fixed weather icons not syncing on multiplayer.
+- Fixed flickering of overlays when pressing the key.
+
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.3.1 | NeoForge 1.21.8
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
@@ -38,10 +47,18 @@
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
+### Changes
+- Split some variables to have both client and server side variables.
+- Fixed weather icons not syncing on multiplayer.
+- Fixed flickering of overlays when pressing the key.
+
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.1 | NeoForge 1.21.4
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
 
+### Changes
+- Fixed issue with weather not updating during the winter.
+- Fixed moon phases not updating in some cases.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.2.0 | NeoForge 1.21.4
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
