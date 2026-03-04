@@ -83,13 +83,35 @@ The realtimemod command is used for mod mechanics and mod creator support.
         - target (Single player)
           - amountC (The amount to add for temperature can be negative or positive numbers)
 
+
+
+
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#page-index) RTM Stats
+The stats command lists stats about the game and it's players.  
+  
+Players must be online to check there stats.
+
+| Command | Description |
+| --- | --- |
+| gameTime | This lists the full time the map has been running for. |
+| playTime | This shows how long your player has been playing for. |
+
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#page-index) Command Structure
+- rtmstats
+  - gameTime
+  - playTime
+    - <player>
+
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#page-index) History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
-
 - `2.0.0`
   - Added the format command
   - Added the ability for players to format their weather icons, temperature, and time formats.
   - Added the real time mod command.
   - Added a way for the mod to update players temperature
   - Added a way for the mod to add a value positive or negative to the players temperature.
+- `2.4.0`
+  - Added the RTM Stats command.
+  - Added playTime which lists the amount of time the player has played for the stats command.
+  - Added gameTime which lists the amount of time the game has run for for the stats command.
