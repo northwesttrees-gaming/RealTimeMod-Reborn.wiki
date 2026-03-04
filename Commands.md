@@ -12,7 +12,7 @@
 | `► ►` [Command Structure](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-command-structure) |
 | `►` [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-real-time-mod) |
 | `► ►` [Command Structure](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-command-structure-1) |
-| `►` [Real Time Mod](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-rtm-stats) |
+| `►` [RTM Stats](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-rtm-stats) |
 | `► ►` [Command Structure](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-command-structure-2) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Commands#-history) |
 
