@@ -17,7 +17,7 @@
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Calendar#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Calendar#page-index) Overview
-| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Items) |
 | --- |
 
 The Calendar item can be used to view the number of real-world (IRL) days that have passed since the world was created.  
@@ -56,7 +56,7 @@ For example, if the world was created on August 10, 2026, and you log in again o
 This calculation works the same way in both single player and multiplayer.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Calendar#page-index) History
-| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
+| [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Items) |
 | --- |
 
 - `2.7.0`
