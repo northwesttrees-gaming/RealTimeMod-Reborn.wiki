@@ -40,6 +40,7 @@
 - Added support to get days the game has been active for.
 - Added support to calculate days since creation.
 - Added missing translations for block item names.
+- Added translation for calendar item.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.6.0 | NeoForge 1.21.8
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
