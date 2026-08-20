@@ -45,6 +45,27 @@ Right-clicking with the Calendar will display additional information about the w
 2. Days Since Creation – The number of real-world (IRL) days that have passed since the world's recorded creation date.
 3. Anniversary – The month, day, and year of the world's recorded creation date.
 
+### Active Days
+Active days is a counter for how many days the game has been active for.  
+  
+In single player, this counter tracks how many different real-world (IRL) days the player has logged into the world.  
+  
+For example, the counter will be 1 on the day the world is created. If the player logs into the world on a different IRL day, such as the following day, the counter will increase to 2.  
+  
+In multiplayer, this counter tracks the number of real-world (IRL) days the server has been active.  
+  
+Unlike single player, the counter will continue to increase as long as the server is running and the world tick update script can execute. If the server or game is paused in a way that prevents the world tick update script from running, the counter will not progress.
+
+### Days Since Creation
+This number represents how many real-world (IRL) days have passed since the world was created.  
+  
+For example, if the world was created on August 10, 2026, and you log in again on August 17, 2026, the number will return 7, as seven days have passed since the world's creation date.  
+  
+This calculation works the same way in both single player and multiplayer.
+
+### Anniversary
+This date represents when the mod was first added to the world. If the mod was added on the same day the world was created, this date will also represent the anniversary of the world's creation.
+
 > [!NOTE]
 > Do note that the creation date is always when the mod is added to the game.  
 >  
