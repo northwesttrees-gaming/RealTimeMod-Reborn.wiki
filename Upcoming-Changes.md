@@ -27,7 +27,7 @@
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Temperature#page-index) Changes
 
-## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Temperature#page-index) Blocks
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Temperature#page-index) Advancements
 - [x] Added game rule to enable or disable advancement loot.
 - [x] Added support rewards when advancements are granted though script.
 - [ ] Removed reward parameter from advancements.
