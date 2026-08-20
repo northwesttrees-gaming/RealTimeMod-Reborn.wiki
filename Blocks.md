@@ -8,6 +8,7 @@
 Below are the block pages for the mod.
 | Icon | Page |
 | --- | --- |
+| 📅 | [Caldendar](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar) |
 | 🧊 | [Cooler](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Cooler) |
 | 🔥 | [Heater](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Heater) |
 | 🌡️ | [Thermostat](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Thermostat) |
