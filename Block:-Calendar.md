@@ -11,9 +11,9 @@
 | `►` [Events](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-events) |
 | `►` [Calendar Numbers](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-calendar-numbers) |
 | `►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-usage) |
-| `►►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-usage) |
-| `►►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-usage) |
-| `►►` [Usage](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-usage) |
+| `►►` [Active Days](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-active-days) |
+| `►►` [Days Since Creation](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-days-since-creation) |
+| `►►` [Anniversary](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-anniversary) |
 | [History](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#-history) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Calendar#page-index) Overview
