@@ -9,4 +9,4 @@ Below are the block pages for the mod.
 | Icon | Page |
 | --- | --- |
 | 📅 | [Calendar](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Calendar) |
-| ⏰ | [Calendar](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Clock) |
+| ⏰ | [Clock](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Clock) |
