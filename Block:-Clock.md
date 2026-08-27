@@ -15,8 +15,9 @@
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Block:-Clock#page-index) Overview
 | [Back to Real Time Mod 2 Blocks Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Blocks) |
 | --- |
-The Clock Block is placed by right-clicking a block with the [Clock Item](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Clock).
-
+  
+The Clock Block is placed by right-clicking a block with the [Clock Item](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Clock).  
+  
 The Clock Block displays the current real-world (IRL) hour based on the computer running the game.  
   
 Right-clicking the Clock Block displays more detailed time information, including the current time in both 24-hour and 12-hour formats, as well as the anniversary time.
