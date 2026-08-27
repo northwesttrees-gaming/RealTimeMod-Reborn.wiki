@@ -9,6 +9,8 @@
 
 | Sections |
 | --- |
+| [RTM 2.12.0 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-2120--neoforge-1218) |
+| [RTM 2.11.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-2110--neoforge-1211) |
 | [RTM 2.10.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-2100--neoforge-1211) |
 | [RTM 2.9.0 - NeoForge 1.21.8](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-290--neoforge-1218) |
 | [RTM 2.8.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-280--neoforge-1211) |
@@ -26,6 +28,27 @@
 | [RTM 2.0.0 - NeoForge 1.21.1](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-200--neoforge-1211) |
 | [RTM 1.1.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-110--neoforge-1204) |
 | [RTM 1.0.0 - NeoForge 1.20.4](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#-rtm-100--neoforge-1204) |
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.12.0 | NeoForge 1.21.8
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+### Changes
+- Port from Real Time Mod 2.11.0 Minecraft 1.21.1 to Minecraft 1.21.8.
+
+# [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.11.0 | NeoForge 1.21.1
+| [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
+| --- |
+
+### Changes
+- Added game rule to enable or disable advancement loot.
+- Added support rewards when advancements are granted though script.
+- Added Clock Block.
+- Added Clock item.
+- Added Clock item recipe.
+- Removed reward parameter from advancements.
+- Right-clicking on the clock block will show the computer time in 12h/24h formats.
+- Right-clicking on the clock block will also show the anniversary time when the world was created or mod was added.
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Changes#page-index) RTM 2.10.0 | NeoForge 1.21.1
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
