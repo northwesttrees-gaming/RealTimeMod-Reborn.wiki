@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page reflects the latest version of Real Time Mod ``2.7.0`` and up.
+> This page reflects the latest version of Real Time Mod ``2.11.0`` and up.
 
 # Pages
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -9,3 +9,4 @@ Below are the block pages for the mod.
 | Icon | Page |
 | --- | --- |
 | 📅 | [Calendar](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Calendar) |
+| ⏰ | [Calendar](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Item:-Clock) |
