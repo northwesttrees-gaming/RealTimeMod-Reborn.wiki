@@ -30,7 +30,7 @@
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-9) |
 | `►` [RTM Entity Temperature Effects](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-entity-temperature-effects) |
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-10) |
-| `►` [RTM Entity Temperature Effects](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-use-advancement-reward-loot) |
+| `►` [RTM Use Advancement Reward Loot](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-use-advancement-reward-loot) |
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-11) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#page-index) Game Rules
