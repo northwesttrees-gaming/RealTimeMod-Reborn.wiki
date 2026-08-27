@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page reflects the latest version of Real Time Mod ``2.0.0`` and up.
+> This page reflects the latest version of Real Time Mod ``2.11.0`` and up.
 
 # Page Index
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -29,7 +29,9 @@
 | `►` [RTM Player Temperature Effects](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-player-temperature-effects) |
 | `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-9) |
 | `►` [RTM Entity Temperature Effects](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-entity-temperature-effects) |
-| `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-9) |
+| `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-10) |
+| `►` [RTM Entity Temperature Effects](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-rtm-use-advancement-reward-loot) |
+| `► ►` [Notes](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#-notes-11) |
 
 # [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#page-index) Game Rules
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
@@ -155,10 +157,21 @@
 - Biomes, seasons, weather and other temperature factors will impact the entities temperature.
 - Crafting Coolers and Heaters can help moderate the entities temperature.
 
+## [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#page-index) RTM Use Advancement Reward Loot
+- Machine name: realtimeUseAdvancementRewardLoot
+- Description: If enabled, players will be given reward loot when they complete advancements.
+- Category: Updates
+- Type: Logic
+- Default value: false
+### [▲](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki/Game-Rules#page-index) Notes
+- When enabled players will get the loot like in earlier releases of the mod when they reach milestones times.
+- When disabled players will not get the loot when they reach milestone times and get the achievements.
+
 # History
 | [Back to Real Time Mod 2 Wiki](https://github.com/northwesttrees-gaming/RealTimeMod-Reborn/wiki) |
 | --- |
-
+- ``2.11.0``
+  - Added realtimeUseAdvancementRewardLoot game rule.
 - ``2.0.0``
   - Added realtimeEnabled game rule.
   - Added realtimeOffsetMinutes game rule.
